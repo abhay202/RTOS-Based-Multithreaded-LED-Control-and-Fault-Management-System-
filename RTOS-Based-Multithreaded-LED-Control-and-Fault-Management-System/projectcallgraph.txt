@@ -1,0 +1,3840 @@
+
+Static Call Graph for image .\Objects\Project_2_Base.axf
+
+#<CALLGRAPH># ARM Linker, 6220000: Last Updated: Thu Nov  7 12:51:18 2024
+Maximum Stack Usage =        216 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)
+Call chain for Maximum Stack Depth:
+Thread_Read_Accelerometer => convert_xyz_to_roll_pitch => atan2 => atan => __kernel_poly => __aeabi_dmul
+
+
+Functions with no stack information
+
+ * __user_initial_stackheap
+ * SVC_Handler
+ * PendSV_Handler
+ * SysTick_Handler
+
+
+Mutually Recursive functions
+ * NMI_Handler => NMI_Handler
+ * HardFault_Handler => HardFault_Handler
+ * osRtxErrorNotify => osRtxErrorNotify
+
+
+Function Pointers
+
+ * ADC0_IRQHandler from adc.o(.text.ADC0_IRQHandler) referenced from startup_mkl25z4.o(RESET)
+ * CMP0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * Control_DutyCycle_Handler from control.o(.text.Control_DutyCycle_Handler) referenced 2 times from ui.o(.data.Fields)
+ * Control_IntNonNegative_Handler from control.o(.text.Control_IntNonNegative_Handler) referenced 6 times from ui.o(.data.Fields)
+ * Control_OnOff_Handler from control.o(.text.Control_OnOff_Handler) referenced 4 times from ui.o(.data.Fields)
+ * DAC0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * DMA0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * DMA1_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * DMA2_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * DMA3_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * DefaultISR from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(.text)
+ * FTFA_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * HardFault_Handler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * I2C0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * I2C1_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * LLWU_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * LPTMR0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * LVD_LVW_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * MCG_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * NMI_Handler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * PIT_IRQHandler from timers.o(.text.PIT_IRQHandler) referenced from startup_mkl25z4.o(RESET)
+ * PORTA_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * PORTD_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * PendSV_Handler from irq_armv6m.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * RTC_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * RTC_Seconds_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * Reserved20_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * Reserved39_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * Reserved45_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * Reset_Handler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * SPI0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * SPI1_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * SVC_Handler from irq_armv6m.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * SysTick_Handler from irq_armv6m.o(.text) referenced from rtx_kernel.o(.text.svcRtxKernelStart)
+ * SysTick_Handler from irq_armv6m.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * SystemInit from system_mkl25z4.o(.text.SystemInit) referenced from startup_mkl25z4.o(.text)
+ * TPM0_IRQHandler from timers.o(.text.TPM0_IRQHandler) referenced from startup_mkl25z4.o(RESET)
+ * TPM1_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * TPM2_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * TSI0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * Thread_Draw_UI_Controls from threads.o(.text.Thread_Draw_UI_Controls) referenced from threads.o(.text.Create_OS_Objects)
+ * Thread_Draw_Waveforms from threads.o(.text.Thread_Draw_Waveforms) referenced from threads.o(.text.Create_OS_Objects)
+ * Thread_Fault_Injector from fault.o(.text.Thread_Fault_Injector) referenced from fault.o(.text.Fault_Init)
+ * Thread_Read_Accelerometer from threads.o(.text.Thread_Read_Accelerometer) referenced from threads.o(.text.Create_OS_Objects)
+ * Thread_Read_Touchscreen from threads.o(.text.Thread_Read_Touchscreen) referenced from threads.o(.text.Create_OS_Objects)
+ * Thread_Update_Setpoint from threads.o(.text.Thread_Update_Setpoint) referenced from threads.o(.text.Create_OS_Objects)
+ * UART0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * UART1_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * UART2_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * USB0_IRQHandler from startup_mkl25z4.o(.text) referenced from startup_mkl25z4.o(RESET)
+ * __main from __main.o(!!!main) referenced from startup_mkl25z4.o(.text)
+ * _printf_input_char from _printf_char_common.o(.text) referenced from _printf_char_common.o(.text)
+ * _snputc from _snputc.o(.text) referenced from noretval__2snprintf.o(.text)
+ * _sputc from _sputc.o(.text) referenced from noretval__2sprintf.o(.text)
+ * osRtxIdleThread from rtx_config.o(.text.osRtxIdleThread) referenced from rtx_thread.o(.text.osRtxThreadStartup)
+ * osRtxMemoryInit from rtx_memory.o(.text.osRtxMemoryInit) referenced from rtx_kernel.o(.text.svcRtxKernelInitialize)
+ * osRtxMessageQueuePostProcess from rtx_msgqueue.o(.text.osRtxMessageQueuePostProcess) referenced from rtx_msgqueue.o(.text.svcRtxMessageQueueNew)
+ * osRtxThreadPostProcess from rtx_thread.o(.text.osRtxThreadPostProcess) referenced from rtx_thread.o(.text.svcRtxThreadNew)
+ * osRtxTimerSetup from rtx_timer.o(.text.osRtxTimerSetup) referenced from rtx_lib.o(.rodata)
+ * osRtxTimerThread from rtx_timer.o(.text.osRtxTimerThread) referenced from rtx_lib.o(.rodata)
+ * osRtxTimerTick from rtx_timer.o(.text.osRtxTimerTick) referenced from rtx_timer.o(.text.osRtxTimerSetup)
+ * osThreadEntry from rtx_thread.o(.text.osThreadEntry) referenced from rtx_thread.o(.text.svcRtxThreadNew)
+ * svcRtxDelay from rtx_delay.o(.text.svcRtxDelay) referenced from rtx_delay.o(.text.osDelay)
+ * svcRtxDelayUntil from rtx_delay.o(.text.svcRtxDelayUntil) referenced from rtx_delay.o(.text.osDelayUntil)
+ * svcRtxKernelGetState from rtx_kernel.o(.text.svcRtxKernelGetState) referenced from rtx_kernel.o(.text.osKernelGetState)
+ * svcRtxKernelGetTickCount from rtx_kernel.o(.text.svcRtxKernelGetTickCount) referenced from rtx_kernel.o(.text.osKernelGetTickCount)
+ * svcRtxKernelInitialize from rtx_kernel.o(.text.svcRtxKernelInitialize) referenced from rtx_kernel.o(.text.osKernelInitialize)
+ * svcRtxKernelLock from rtx_kernel.o(.text.svcRtxKernelLock) referenced from rtx_kernel.o(.text.osKernelLock)
+ * svcRtxKernelStart from rtx_kernel.o(.text.svcRtxKernelStart) referenced from rtx_kernel.o(.text.osKernelStart)
+ * svcRtxMessageQueueGet from rtx_msgqueue.o(.text.svcRtxMessageQueueGet) referenced from rtx_msgqueue.o(.text.osMessageQueueGet)
+ * svcRtxMessageQueueNew from rtx_msgqueue.o(.text.svcRtxMessageQueueNew) referenced from rtx_msgqueue.o(.text.osMessageQueueNew)
+ * svcRtxMessageQueuePut from rtx_msgqueue.o(.text.svcRtxMessageQueuePut) referenced from rtx_msgqueue.o(.text.osMessageQueuePut)
+ * svcRtxMutexAcquire from rtx_mutex.o(.text.svcRtxMutexAcquire) referenced from rtx_mutex.o(.text.osMutexAcquire)
+ * svcRtxMutexDelete from rtx_mutex.o(.text.svcRtxMutexDelete) referenced from rtx_mutex.o(.text.osMutexDelete)
+ * svcRtxMutexNew from rtx_mutex.o(.text.svcRtxMutexNew) referenced from rtx_mutex.o(.text.osMutexNew)
+ * svcRtxMutexRelease from rtx_mutex.o(.text.svcRtxMutexRelease) referenced from rtx_mutex.o(.text.osMutexRelease)
+ * svcRtxThreadExit from rtx_thread.o(.text.svcRtxThreadExit) referenced from rtx_thread.o(.text.osThreadExit)
+ * svcRtxThreadGetId from rtx_thread.o(.text.svcRtxThreadGetId) referenced from rtx_thread.o(.text.osThreadGetId)
+ * svcRtxThreadNew from rtx_thread.o(.text.svcRtxThreadNew) referenced from rtx_thread.o(.text.osThreadNew)
+ * svcRtxThreadSetPriority from rtx_thread.o(.text.svcRtxThreadSetPriority) referenced from rtx_thread.o(.text.osThreadSetPriority)
+
+
+Global Symbols
+
+	__main (Thumb, 8 bytes, Stack size 0 bytes, __main.o(!!!main))
+
+		[Calls]
+
+			 * __scatterload
+			 * __rt_entry
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(.text)
+
+	__scatterload (Thumb, 0 bytes, Stack size unknown bytes, __scatter.o(!!!scatter))
+
+		[Called By]
+
+			 * __main
+
+	__scatterload_rt2 (Thumb, 74 bytes, Stack size unknown bytes, __scatter.o(!!!scatter), UNUSED)
+
+		[Calls]
+
+			 * __rt_entry
+
+	__scatterload_rt2_thumb_only (Thumb, 0 bytes, Stack size unknown bytes, __scatter.o(!!!scatter), UNUSED)
+
+	__scatterload_loop (Thumb, 0 bytes, Stack size unknown bytes, __scatter.o(!!!scatter), UNUSED)
+
+	__scatterload_null (Thumb, 2 bytes, Stack size unknown bytes, __scatter.o(!!handler_null), UNUSED)
+
+	__scatterload_zeroinit (Thumb, 28 bytes, Stack size unknown bytes, __scatter_zi.o(!!handler_zi), UNUSED)
+
+	_printf_percent (Thumb, 0 bytes, Stack size unknown bytes, _printf_percent.o(.ARM.Collect$$_printf_percent$$00000000))
+
+		[Called By]
+
+			 * __printf
+
+	_printf_d (Thumb, 0 bytes, Stack size unknown bytes, _printf_d.o(.ARM.Collect$$_printf_percent$$00000009))
+
+		[Stack]
+
+			Max Depth = 88 + Unknown Stack Size
+			Call Chain = _printf_d => _printf_u => _printf_int_dec => _printf_int_common => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_u
+			 * _printf_int_dec
+
+	_printf_u (Thumb, 0 bytes, Stack size unknown bytes, _printf_u.o(.ARM.Collect$$_printf_percent$$0000000A))
+
+		[Stack]
+
+			Max Depth = 88 + Unknown Stack Size
+			Call Chain = _printf_u => _printf_int_dec => _printf_int_common => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_s
+			 * _printf_int_dec
+
+		[Called By]
+
+			 * _printf_d
+
+	_printf_s (Thumb, 0 bytes, Stack size unknown bytes, _printf_s.o(.ARM.Collect$$_printf_percent$$00000014))
+
+		[Stack]
+
+			Max Depth = 40 + Unknown Stack Size
+			Call Chain = _printf_s => _printf_string => _printf_cs_common => _printf_str => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_percent_end
+			 * _printf_string
+
+		[Called By]
+
+			 * _printf_u
+
+	_printf_percent_end (Thumb, 0 bytes, Stack size unknown bytes, _printf_percent_end.o(.ARM.Collect$$_printf_percent$$00000017))
+
+		[Called By]
+
+			 * _printf_s
+
+	__rt_lib_init (Thumb, 0 bytes, Stack size unknown bytes, libinit.o(.ARM.Collect$$libinit$$00000000))
+
+		[Called By]
+
+			 * __rt_entry_li
+
+	__rt_lib_init_alloca_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000030))
+
+	__rt_lib_init_argv_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$0000002E))
+
+	__rt_lib_init_atexit_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$0000001D))
+
+	__rt_lib_init_clock_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000023))
+
+	__rt_lib_init_cpp_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000034))
+
+	__rt_lib_init_exceptions_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000032))
+
+	__rt_lib_init_fp_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000002))
+
+	__rt_lib_init_fp_trap_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000021))
+
+	__rt_lib_init_getenv_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000025))
+
+	__rt_lib_init_heap_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$0000000C))
+
+	__rt_lib_init_lc_collate_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000013))
+
+	__rt_lib_init_lc_ctype_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000015))
+
+	__rt_lib_init_lc_monetary_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000017))
+
+	__rt_lib_init_lc_numeric_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000019))
+
+	__rt_lib_init_lc_time_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$0000001B))
+
+	__rt_lib_init_preinit_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000006))
+
+	__rt_lib_init_rand_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000010))
+
+	__rt_lib_init_relocate_pie_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000004))
+
+	__rt_lib_init_return (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000035))
+
+	__rt_lib_init_signal_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$0000001F))
+
+	__rt_lib_init_stdio_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$00000027))
+
+	__rt_lib_init_user_alloc_1 (Thumb, 0 bytes, Stack size unknown bytes, libinit2.o(.ARM.Collect$$libinit$$0000000E))
+
+	__rt_lib_shutdown (Thumb, 0 bytes, Stack size unknown bytes, libshutdown.o(.ARM.Collect$$libshutdown$$00000000))
+
+		[Called By]
+
+			 * __rt_exit_ls
+
+	__rt_lib_shutdown_cpp_1 (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$00000002))
+
+	__rt_lib_shutdown_fp_trap_1 (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$00000007))
+
+	__rt_lib_shutdown_heap_1 (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$0000000F))
+
+	__rt_lib_shutdown_return (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$00000010))
+
+	__rt_lib_shutdown_signal_1 (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$0000000A))
+
+	__rt_lib_shutdown_stdio_1 (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$00000004))
+
+	__rt_lib_shutdown_user_alloc_1 (Thumb, 0 bytes, Stack size unknown bytes, libshutdown2.o(.ARM.Collect$$libshutdown$$0000000C))
+
+	__rt_entry (Thumb, 0 bytes, Stack size unknown bytes, __rtentry.o(.ARM.Collect$$rtentry$$00000000))
+
+		[Called By]
+
+			 * __main
+			 * __scatterload_rt2
+
+	__rt_entry_presh_1 (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$00000002))
+
+	__rt_entry_sh (Thumb, 0 bytes, Stack size unknown bytes, __rtentry4.o(.ARM.Collect$$rtentry$$00000004))
+
+		[Stack]
+
+			Max Depth = 8 + Unknown Stack Size
+			Call Chain = __rt_entry_sh => __user_setup_stackheap
+
+
+		[Calls]
+
+			 * __user_setup_stackheap
+
+	__rt_entry_postsh_1 (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$00000008))
+
+		[Stack]
+
+			Max Depth = 16 + Unknown Stack Size
+			Call Chain = __rt_entry_postsh_1 => _platform_post_stackheap_init => osKernelInitialize
+
+
+		[Calls]
+
+			 * _platform_post_stackheap_init
+
+	__rt_entry_li (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$0000000A))
+
+		[Calls]
+
+			 * __rt_lib_init
+
+	__rt_entry_main (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$0000000D))
+
+		[Stack]
+
+			Max Depth = 124 + Unknown Stack Size
+			Call Chain = __rt_entry_main => main => LCD_Text_PrintStr_RC => LCD_Text_PrintChar => LCD_Start_Rectangle
+
+
+		[Calls]
+
+			 * main
+			 * exit
+
+	__rt_entry_postli_1 (Thumb, 0 bytes, Stack size unknown bytes, __rtentry2.o(.ARM.Collect$$rtentry$$0000000C))
+
+	__rt_exit (Thumb, 0 bytes, Stack size unknown bytes, rtexit.o(.ARM.Collect$$rtexit$$00000000))
+
+		[Called By]
+
+			 * exit
+
+	__rt_exit_ls (Thumb, 0 bytes, Stack size unknown bytes, rtexit2.o(.ARM.Collect$$rtexit$$00000003))
+
+		[Calls]
+
+			 * __rt_lib_shutdown
+
+	__rt_exit_prels_1 (Thumb, 0 bytes, Stack size unknown bytes, rtexit2.o(.ARM.Collect$$rtexit$$00000002))
+
+	__rt_exit_exit (Thumb, 0 bytes, Stack size unknown bytes, rtexit2.o(.ARM.Collect$$rtexit$$00000004))
+
+		[Calls]
+
+			 * _sys_exit
+
+	__aeabi_memcpy4 (Thumb, 56 bytes, Stack size 0 bytes, rt_memcpy.o(.emb_text))
+
+		[Called By]
+
+			 * __aeabi_memcpy
+
+	__aeabi_memcpy8 (Thumb, 0 bytes, Stack size 0 bytes, rt_memcpy.o(.emb_text), UNUSED)
+
+	Reset_Handler (Thumb, 12 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	NMI_Handler (Thumb, 2 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Calls]
+
+			 * NMI_Handler
+
+		[Called By]
+
+			 * NMI_Handler
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	HardFault_Handler (Thumb, 2 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Calls]
+
+			 * HardFault_Handler
+
+		[Called By]
+
+			 * HardFault_Handler
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	CMP0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	DAC0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	DMA0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	DMA1_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	DMA2_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	DMA3_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	DefaultISR (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(.text)
+
+	FTFA_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	I2C0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	I2C1_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	LLWU_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	LPTMR0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	LVD_LVW_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	MCG_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	PORTA_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	PORTD_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	RTC_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	RTC_Seconds_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	Reserved20_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	Reserved39_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	Reserved45_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	SPI0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	SPI1_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	TPM1_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	TPM2_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	TSI0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	UART0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	UART1_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	UART2_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	USB0_IRQHandler (Thumb, 0 bytes, Stack size 0 bytes, startup_mkl25z4.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	__user_initial_stackheap (Thumb, 0 bytes, Stack size unknown bytes, startup_mkl25z4.o(.text))
+
+		[Called By]
+
+			 * __user_setup_stackheap
+
+	SVC_Handler (Thumb, 132 bytes, Stack size unknown bytes, irq_armv6m.o(.text))
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	PendSV_Handler (Thumb, 12 bytes, Stack size unknown bytes, irq_armv6m.o(.text))
+
+		[Stack]
+
+			Max Depth = 56 + Unknown Stack Size
+			Call Chain = PendSV_Handler => osRtxPendSV_Handler => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxPendSV_Handler
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	SysTick_Handler (Thumb, 12 bytes, Stack size unknown bytes, irq_armv6m.o(.text))
+
+		[Stack]
+
+			Max Depth = 80 + Unknown Stack Size
+			Call Chain = SysTick_Handler => osRtxTick_Handler => osRtxThreadDelayTick => osRtxMutexOwnerRestore => osRtxThreadListSort => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxTick_Handler
+
+		[Address Reference Count : 2]
+			 * startup_mkl25z4.o(RESET)
+			 * rtx_kernel.o(.text.svcRtxKernelStart)
+
+	__aeabi_lmul (Thumb, 48 bytes, Stack size 12 bytes, llmul.o(.text))
+
+		[Stack]
+
+			Max Depth = 12			Call Chain = __aeabi_lmul
+
+
+		[Called By]
+
+			 * Multiply_FX
+
+	_ll_mul (Thumb, 0 bytes, Stack size 12 bytes, llmul.o(.text), UNUSED)
+
+	__2sprintf (Thumb, 36 bytes, Stack size 32 bytes, noretval__2sprintf.o(.text))
+
+		[Stack]
+
+			Max Depth = 128 + Unknown Stack Size
+			Call Chain = __2sprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * _sputc
+			 * _printf_char_common
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+
+	__2snprintf (Thumb, 60 bytes, Stack size 32 bytes, noretval__2snprintf.o(.text))
+
+		[Stack]
+
+			Max Depth = 128 + Unknown Stack Size
+			Call Chain = __2snprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * _printf_char_common
+
+		[Called By]
+
+			 * UI_Update_Volatile_Field_Values
+			 * UI_Update_Controls
+			 * UI_Process_Touch
+
+	_printf_pre_padding (Thumb, 44 bytes, Stack size 16 bytes, _printf_pad.o(.text))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = _printf_pre_padding
+
+
+		[Called By]
+
+			 * _printf_str
+			 * _printf_int_common
+
+	_printf_post_padding (Thumb, 34 bytes, Stack size 16 bytes, _printf_pad.o(.text))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = _printf_post_padding
+
+
+		[Called By]
+
+			 * _printf_str
+			 * _printf_int_common
+
+	_printf_str (Thumb, 82 bytes, Stack size 16 bytes, _printf_str.o(.text))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = _printf_str => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_post_padding
+			 * _printf_pre_padding
+
+		[Called By]
+
+			 * _printf_cs_common
+
+	__use_two_region_memory (Thumb, 2 bytes, Stack size 0 bytes, heapauxi.o(.text), UNUSED)
+
+	__rt_heap_escrow$2region (Thumb, 2 bytes, Stack size 0 bytes, heapauxi.o(.text), UNUSED)
+
+	__rt_heap_expand$2region (Thumb, 2 bytes, Stack size 0 bytes, heapauxi.o(.text), UNUSED)
+
+	_sputc (Thumb, 10 bytes, Stack size 0 bytes, _sputc.o(.text))
+
+		[Called By]
+
+			 * __2sprintf
+
+		[Address Reference Count : 1]
+			 * noretval__2sprintf.o(.text)
+
+	__aeabi_errno_addr (Thumb, 8 bytes, Stack size 8 bytes, rt_errno_addr_twolibspace.o(.text))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = __aeabi_errno_addr => __user_perthread_libspace => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * __user_perthread_libspace
+
+		[Called By]
+
+			 * __set_errno
+			 * __read_errno
+
+	__errno$twolibspace (Thumb, 0 bytes, Stack size 8 bytes, rt_errno_addr_twolibspace.o(.text), UNUSED)
+
+	__rt_errno_addr$twolibspace (Thumb, 0 bytes, Stack size 8 bytes, rt_errno_addr_twolibspace.o(.text), UNUSED)
+
+	_printf_int_dec (Thumb, 90 bytes, Stack size 32 bytes, _printf_dec.o(.text))
+
+		[Stack]
+
+			Max Depth = 88			Call Chain = _printf_int_dec => _printf_int_common => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_truncate_unsigned (Weak Reference)
+			 * _printf_truncate_signed (Weak Reference)
+			 * __rt_udiv10
+			 * _printf_int_common
+
+		[Called By]
+
+			 * _printf_u
+			 * _printf_d
+
+	__printf (Thumb, 386 bytes, Stack size 32 bytes, __printf_flags_ss_wp.o(.text))
+
+		[Stack]
+
+			Max Depth = 32 + Unknown Stack Size
+			Call Chain = __printf
+
+
+		[Calls]
+
+			 * _printf_percent
+			 * _is_digit
+
+		[Called By]
+
+			 * _printf_char_common
+
+	strlen (Thumb, 62 bytes, Stack size 12 bytes, strlen.o(.text))
+
+		[Stack]
+
+			Max Depth = 12			Call Chain = strlen
+
+
+		[Called By]
+
+			 * UI_Identify_Field
+
+	__aeabi_memcpy (Thumb, 130 bytes, Stack size 24 bytes, rt_memcpy.o(.text))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = __aeabi_memcpy
+
+
+		[Calls]
+
+			 * __aeabi_memcpy4
+
+		[Called By]
+
+			 * osMessageQueueGet
+			 * osMessageQueuePut
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * osRtxMessageQueuePostProcess
+
+	__rt_memcpy (Thumb, 0 bytes, Stack size 24 bytes, rt_memcpy.o(.text), UNUSED)
+
+	_memset_w (Thumb, 26 bytes, Stack size 0 bytes, rt_memclr.o(.text))
+
+		[Called By]
+
+			 * __rt_memclr_w
+			 * _memset
+
+	_memset (Thumb, 30 bytes, Stack size 0 bytes, rt_memclr.o(.text))
+
+		[Calls]
+
+			 * _memset_w
+
+		[Called By]
+
+			 * __aeabi_memclr
+
+	__aeabi_memclr (Thumb, 4 bytes, Stack size 0 bytes, rt_memclr.o(.text))
+
+		[Calls]
+
+			 * _memset
+
+		[Called By]
+
+			 * svcRtxThreadNew
+			 * svcRtxMessageQueueNew
+
+	__rt_memclr (Thumb, 0 bytes, Stack size 0 bytes, rt_memclr.o(.text), UNUSED)
+
+	__aeabi_memclr4 (Thumb, 0 bytes, Stack size 0 bytes, rt_memclr.o(.text))
+
+		[Called By]
+
+			 * svcRtxThreadNew
+			 * svcRtxMutexNew
+			 * svcRtxKernelInitialize
+
+	__aeabi_memclr8 (Thumb, 0 bytes, Stack size 0 bytes, rt_memclr.o(.text), UNUSED)
+
+	__rt_memclr_w (Thumb, 4 bytes, Stack size 0 bytes, rt_memclr.o(.text), UNUSED)
+
+		[Calls]
+
+			 * _memset_w
+
+	__aeabi_d2f (Thumb, 0 bytes, Stack size 12 bytes, d2f.o(.text))
+
+		[Stack]
+
+			Max Depth = 12			Call Chain = __aeabi_d2f
+
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+
+	__truncdfsf2 (Thumb, 0 bytes, Stack size 12 bytes, d2f.o(.text), UNUSED)
+
+	_d2f (Thumb, 120 bytes, Stack size 12 bytes, d2f.o(.text), UNUSED)
+
+	__adddf3 (Thumb, 0 bytes, Stack size 8 bytes, daddsub.o(.text), UNUSED)
+
+	__aeabi_dadd (Thumb, 0 bytes, Stack size 8 bytes, daddsub.o(.text))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = __aeabi_dadd
+
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+			 * __kernel_poly
+			 * __mathlib_dbl_infnan2
+			 * atan
+
+	_dadd (Thumb, 26 bytes, Stack size 8 bytes, daddsub.o(.text), UNUSED)
+
+		[Calls]
+
+			 * _dsub1
+			 * _dadd1
+
+	__aeabi_dsub (Thumb, 0 bytes, Stack size 8 bytes, daddsub.o(.text))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = __aeabi_dsub
+
+
+		[Called By]
+
+			 * atan
+			 * atan2
+
+	__subdf3 (Thumb, 0 bytes, Stack size 8 bytes, daddsub.o(.text), UNUSED)
+
+	_dsub (Thumb, 22 bytes, Stack size 8 bytes, daddsub.o(.text), UNUSED)
+
+		[Calls]
+
+			 * _dsub1
+			 * _dadd1
+
+	__aeabi_drsub (Thumb, 0 bytes, Stack size 16 bytes, daddsub.o(.text))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __aeabi_drsub
+
+
+		[Called By]
+
+			 * atan
+			 * atan2
+
+	_drsb (Thumb, 28 bytes, Stack size 16 bytes, daddsub.o(.text), UNUSED)
+
+		[Calls]
+
+			 * _dsub1
+			 * _dadd1
+
+	__aeabi_ddiv (Thumb, 0 bytes, Stack size 64 bytes, ddiv.o(.text))
+
+		[Stack]
+
+			Max Depth = 64			Call Chain = __aeabi_ddiv
+
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+			 * atan
+			 * atan2
+
+	__divdf3 (Thumb, 0 bytes, Stack size 64 bytes, ddiv.o(.text), UNUSED)
+
+	_ddiv (Thumb, 1072 bytes, Stack size 64 bytes, ddiv.o(.text), UNUSED)
+
+		[Called By]
+
+			 * _drdiv
+
+	_drdiv (Thumb, 20 bytes, Stack size 16 bytes, ddiv.o(.text), UNUSED)
+
+		[Calls]
+
+			 * _ddiv
+
+	__aeabi_d2iz (Thumb, 0 bytes, Stack size 12 bytes, dfixi.o(.text))
+
+		[Stack]
+
+			Max Depth = 12			Call Chain = __aeabi_d2iz
+
+
+		[Called By]
+
+			 * UI_Draw_Scope
+
+	_dfix (Thumb, 98 bytes, Stack size 12 bytes, dfixi.o(.text), UNUSED)
+
+	__aeabi_i2d_normalise (Thumb, 66 bytes, Stack size 0 bytes, dflti.o(.text))
+
+		[Called By]
+
+			 * __aeabi_i2d
+			 * __aeabi_ui2d
+
+	__aeabi_i2d (Thumb, 16 bytes, Stack size 0 bytes, dflti.o(.text))
+
+		[Calls]
+
+			 * __aeabi_i2d_normalise
+
+		[Called By]
+
+			 * UI_Draw_Scope
+			 * convert_xyz_to_roll_pitch
+
+	_dflt (Thumb, 0 bytes, Stack size 0 bytes, dflti.o(.text), UNUSED)
+
+	__aeabi_ui2d (Thumb, 6 bytes, Stack size 0 bytes, dflti.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __aeabi_i2d_normalise
+
+	_dfltu (Thumb, 0 bytes, Stack size 0 bytes, dflti.o(.text), UNUSED)
+
+	__aeabi_dmul (Thumb, 0 bytes, Stack size 56 bytes, dmul.o(.text))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = __aeabi_dmul
+
+
+		[Called By]
+
+			 * UI_Draw_Scope
+			 * convert_xyz_to_roll_pitch
+			 * __kernel_poly
+			 * atan
+
+	__muldf3 (Thumb, 0 bytes, Stack size 56 bytes, dmul.o(.text), UNUSED)
+
+	_dmul (Thumb, 558 bytes, Stack size 56 bytes, dmul.o(.text), UNUSED)
+
+	__aeabi_f2d (Thumb, 0 bytes, Stack size 0 bytes, f2d.o(.text))
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+
+	__extendsfdf2 (Thumb, 0 bytes, Stack size 0 bytes, f2d.o(.text), UNUSED)
+
+	_f2d (Thumb, 80 bytes, Stack size 0 bytes, f2d.o(.text), UNUSED)
+
+	__aeabi_f2iz (Thumb, 0 bytes, Stack size 8 bytes, ffixi.o(.text))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = __aeabi_f2iz
+
+
+		[Called By]
+
+			 * Thread_Read_Accelerometer
+			 * Control_HBLED
+
+	_ffix (Thumb, 76 bytes, Stack size 8 bytes, ffixi.o(.text), UNUSED)
+
+	__aeabi_f2uiz (Thumb, 0 bytes, Stack size 0 bytes, ffixui.o(.text))
+
+		[Called By]
+
+			 * Update_Set_Current
+
+	_ffixu (Thumb, 48 bytes, Stack size 0 bytes, ffixui.o(.text), UNUSED)
+
+	__aeabi_i2f_normalise (Thumb, 72 bytes, Stack size 0 bytes, fflti.o(.text))
+
+		[Called By]
+
+			 * __aeabi_ui2f
+			 * __aeabi_i2f
+
+	__aeabi_i2f (Thumb, 16 bytes, Stack size 0 bytes, fflti.o(.text))
+
+		[Calls]
+
+			 * __aeabi_i2f_normalise
+
+		[Called By]
+
+			 * Control_HBLED
+
+	_fflt (Thumb, 0 bytes, Stack size 0 bytes, fflti.o(.text), UNUSED)
+
+	__aeabi_ui2f (Thumb, 6 bytes, Stack size 0 bytes, fflti.o(.text))
+
+		[Calls]
+
+			 * __aeabi_i2f_normalise
+
+		[Called By]
+
+			 * Update_Set_Current
+
+	_ffltu (Thumb, 0 bytes, Stack size 0 bytes, fflti.o(.text), UNUSED)
+
+	__read_errno (Thumb, 10 bytes, Stack size 8 bytes, _rserrno.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __aeabi_errno_addr
+
+	__set_errno (Thumb, 12 bytes, Stack size 8 bytes, _rserrno.o(.text))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = __set_errno => __aeabi_errno_addr => __user_perthread_libspace => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * __aeabi_errno_addr
+
+		[Called By]
+
+			 * sqrt
+			 * atan2
+
+	_printf_int_common (Thumb, 176 bytes, Stack size 40 bytes, _printf_intcommon.o(.text))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = _printf_int_common => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_post_padding
+			 * _printf_pre_padding
+
+		[Called By]
+
+			 * _printf_int_dec
+
+	_printf_char_common (Thumb, 32 bytes, Stack size 64 bytes, _printf_char_common.o(.text))
+
+		[Stack]
+
+			Max Depth = 96 + Unknown Stack Size
+			Call Chain = _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * __printf
+
+		[Called By]
+
+			 * __2snprintf
+			 * __2sprintf
+
+	_snputc (Thumb, 16 bytes, Stack size 0 bytes, _snputc.o(.text))
+
+		[Address Reference Count : 1]
+			 * noretval__2snprintf.o(.text)
+
+	_printf_cs_common (Thumb, 22 bytes, Stack size 8 bytes, _printf_char.o(.text))
+
+		[Stack]
+
+			Max Depth = 40			Call Chain = _printf_cs_common => _printf_str => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_str
+			 * _printf_mbtowc (Weak Reference)
+
+		[Called By]
+
+			 * _printf_string
+			 * _printf_char
+
+	_printf_char (Thumb, 16 bytes, Stack size 0 bytes, _printf_char.o(.text), UNUSED)
+
+		[Calls]
+
+			 * _printf_cs_common
+
+	_printf_string (Thumb, 8 bytes, Stack size 0 bytes, _printf_char.o(.text))
+
+		[Stack]
+
+			Max Depth = 40			Call Chain = _printf_string => _printf_cs_common => _printf_str => _printf_post_padding
+
+
+		[Calls]
+
+			 * _printf_cs_common
+
+		[Called By]
+
+			 * _printf_s
+
+	__rt_udiv10 (Thumb, 40 bytes, Stack size 0 bytes, rtudiv10.o(.text))
+
+		[Called By]
+
+			 * _printf_int_dec
+
+	_dsqrt (Thumb, 248 bytes, Stack size 20 bytes, dsqrt.o(.text))
+
+		[Stack]
+
+			Max Depth = 20			Call Chain = _dsqrt
+
+
+		[Called By]
+
+			 * sqrt
+
+	__fpl_dcmp_InfNaN (Thumb, 154 bytes, Stack size 24 bytes, dcmpin.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __fpl_dcheck_NaN2
+			 * __fpl_cmpreturn
+
+		[Called By]
+
+			 * _dcmpeq
+
+	__ARM_scalbn (Thumb, 84 bytes, Stack size 16 bytes, dscalbn.o(.text))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __ARM_scalbn
+
+
+		[Called By]
+
+			 * __mathlib_dbl_underflow
+			 * __mathlib_dbl_infnan
+			 * atan
+
+	__fpl_fcmp_InfNaN (Thumb, 96 bytes, Stack size 8 bytes, fcmpin.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __fpl_fcheck_NaN2
+			 * __fpl_cmpreturn
+
+		[Called By]
+
+			 * _fcmpge
+
+	__user_libspace (Thumb, 8 bytes, Stack size 0 bytes, libspace.o(.text), UNUSED)
+
+	__user_perproc_libspace (Thumb, 0 bytes, Stack size 0 bytes, libspace.o(.text))
+
+		[Called By]
+
+			 * __user_setup_stackheap
+
+	__user_setup_stackheap (Thumb, 62 bytes, Stack size 8 bytes, sys_stackheap_outer.o(.text))
+
+		[Stack]
+
+			Max Depth = 8 + Unknown Stack Size
+			Call Chain = __user_setup_stackheap
+
+
+		[Calls]
+
+			 * __user_initial_stackheap
+			 * __user_perproc_libspace
+
+		[Called By]
+
+			 * __rt_entry_sh
+
+	exit (Thumb, 16 bytes, Stack size 8 bytes, exit.o(.text))
+
+		[Stack]
+
+			Max Depth = 8 + Unknown Stack Size
+			Call Chain = exit
+
+
+		[Calls]
+
+			 * __rt_exit
+			 * _call_atexit_fns (Weak Reference)
+
+		[Called By]
+
+			 * __rt_entry_main
+
+	__fpl_cmpreturn (Thumb, 46 bytes, Stack size 0 bytes, cmpret.o(.text), UNUSED)
+
+		[Called By]
+
+			 * __fpl_return_NaN
+			 * __fpl_fcmp_InfNaN
+			 * __fpl_dcmp_InfNaN
+
+	__fpl_dcheck_NaN2 (Thumb, 14 bytes, Stack size 8 bytes, dnan2.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __fpl_return_NaN
+
+		[Called By]
+
+			 * __fpl_dcmp_InfNaN
+
+	__fpl_fcheck_NaN2 (Thumb, 10 bytes, Stack size 8 bytes, fnan2.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __fpl_return_NaN
+
+		[Called By]
+
+			 * __fpl_fcmp_InfNaN
+
+	__fpl_return_NaN (Thumb, 94 bytes, Stack size 8 bytes, retnan.o(.text), UNUSED)
+
+		[Calls]
+
+			 * __fpl_cmpreturn
+
+		[Called By]
+
+			 * __fpl_fcheck_NaN2
+			 * __fpl_dcheck_NaN2
+
+	_sys_exit (Thumb, 8 bytes, Stack size 0 bytes, sys_exit.o(.text))
+
+		[Called By]
+
+			 * __rt_exit_exit
+
+	__I$use$semihosting (Thumb, 0 bytes, Stack size 0 bytes, use_no_semi.o(.text), UNUSED)
+
+	__use_no_semihosting_swi (Thumb, 2 bytes, Stack size 0 bytes, use_no_semi.o(.text), UNUSED)
+
+	__decompress (Thumb, 0 bytes, Stack size unknown bytes, __dczerorl2.o(.text), UNUSED)
+
+	__decompress1 (Thumb, 86 bytes, Stack size unknown bytes, __dczerorl2.o(.text), UNUSED)
+
+	__semihosting_library_function (Thumb, 0 bytes, Stack size unknown bytes, indicate_semi.o(.text), UNUSED)
+
+	ADC0_IRQHandler (Thumb, 196 bytes, Stack size 24 bytes, adc.o(.text.ADC0_IRQHandler))
+
+		[Stack]
+
+			Max Depth = 100			Call Chain = ADC0_IRQHandler => Control_HBLED => UpdatePID_FX => Multiply_FX => __aeabi_lmul
+
+
+		[Calls]
+
+			 * osMessageQueueGet
+			 * osMessageQueuePut
+			 * Control_HBLED
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	Add_FX (Thumb, 4 bytes, Stack size 0 bytes, fx.o(.text.Add_FX))
+
+		[Called By]
+
+			 * UpdatePID_FX
+
+	Control_DutyCycle_Handler (Thumb, 52 bytes, Stack size 8 bytes, control.o(.text.Control_DutyCycle_Handler))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = Control_DutyCycle_Handler
+
+
+		[Calls]
+
+			 * PWM_Set_Value
+
+		[Address Reference Count : 1]
+			 * ui.o(.data.Fields)
+
+	Control_HBLED (Thumb, 384 bytes, Stack size 32 bytes, control.o(.text.Control_HBLED))
+
+		[Stack]
+
+			Max Depth = 76			Call Chain = Control_HBLED => UpdatePID_FX => Multiply_FX => __aeabi_lmul
+
+
+		[Calls]
+
+			 * PWM_Set_Value
+			 * UpdatePID_FX
+			 * __aeabi_fmul
+			 * __aeabi_i2f
+			 * __aeabi_f2iz
+			 * __aeabi_fcmpgt
+			 * __aeabi_fcmpge
+			 * __aeabi_fsub
+			 * __aeabi_fadd
+
+		[Called By]
+
+			 * ADC0_IRQHandler
+
+	Control_IntNonNegative_Handler (Thumb, 26 bytes, Stack size 0 bytes, control.o(.text.Control_IntNonNegative_Handler))
+
+		[Address Reference Count : 1]
+			 * ui.o(.data.Fields)
+
+	Control_OnOff_Handler (Thumb, 20 bytes, Stack size 0 bytes, control.o(.text.Control_OnOff_Handler))
+
+		[Address Reference Count : 1]
+			 * ui.o(.data.Fields)
+
+	Control_RGB_LEDs (Thumb, 52 bytes, Stack size 16 bytes, leds.o(.text.Control_RGB_LEDs))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = Control_RGB_LEDs
+
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+			 * main
+
+	Create_OS_Objects (Thumb, 72 bytes, Stack size 16 bytes, threads.o(.text.Create_OS_Objects))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = Create_OS_Objects => osThreadNew
+
+
+		[Calls]
+
+			 * osThreadNew
+			 * LCD_Create_OS_Objects
+
+		[Called By]
+
+			 * main
+
+	Delay (Thumb, 68 bytes, Stack size 4 bytes, delay.o(.text.Delay))
+
+		[Stack]
+
+			Max Depth = 4			Call Chain = Delay
+
+
+		[Called By]
+
+			 * LCD_Controller_Init
+			 * init_mma
+			 * main
+
+	Fault_Init (Thumb, 20 bytes, Stack size 8 bytes, fault.o(.text.Fault_Init))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = Fault_Init => osThreadNew
+
+
+		[Calls]
+
+			 * osThreadNew
+
+		[Called By]
+
+			 * main
+
+	Init_ADC (Thumb, 112 bytes, Stack size 24 bytes, adc.o(.text.Init_ADC))
+
+		[Stack]
+
+			Max Depth = 40			Call Chain = Init_ADC => osMessageQueueNew
+
+
+		[Calls]
+
+			 * osMessageQueueNew
+
+		[Called By]
+
+			 * LCD_TS_Init
+
+	Init_Buck_HBLED (Thumb, 152 bytes, Stack size 40 bytes, control.o(.text.Init_Buck_HBLED))
+
+		[Stack]
+
+			Max Depth = 68			Call Chain = Init_Buck_HBLED => PWM_Init
+
+
+		[Calls]
+
+			 * PWM_Init
+
+		[Called By]
+
+			 * main
+
+	Init_Debug_Signals (Thumb, 544 bytes, Stack size 20 bytes, debug.o(.text.Init_Debug_Signals))
+
+		[Stack]
+
+			Max Depth = 20			Call Chain = Init_Debug_Signals
+
+
+		[Called By]
+
+			 * main
+
+	Init_RGB_LEDs (Thumb, 84 bytes, Stack size 0 bytes, leds.o(.text.Init_RGB_LEDs))
+
+		[Called By]
+
+			 * main
+
+	LCD_Controller_Init (Thumb, 136 bytes, Stack size 32 bytes, st7789.o(.text.LCD_Controller_Init))
+
+		[Stack]
+
+			Max Depth = 36			Call Chain = LCD_Controller_Init => Delay
+
+
+		[Calls]
+
+			 * Delay
+
+		[Called By]
+
+			 * LCD_Init
+
+	LCD_Create_OS_Objects (Thumb, 16 bytes, Stack size 8 bytes, st7789.o(.text.LCD_Create_OS_Objects))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = LCD_Create_OS_Objects => osMutexNew
+
+
+		[Calls]
+
+			 * osMutexNew
+
+		[Called By]
+
+			 * Create_OS_Objects
+
+	LCD_Erase (Thumb, 12 bytes, Stack size 8 bytes, lcd_text.o(.text.LCD_Erase))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = LCD_Erase => LCD_Fill_Buffer
+
+
+		[Calls]
+
+			 * LCD_Fill_Buffer
+
+		[Called By]
+
+			 * main
+
+	LCD_Fill_Buffer (Thumb, 528 bytes, Stack size 24 bytes, st7789.o(.text.LCD_Fill_Buffer))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = LCD_Fill_Buffer
+
+
+		[Called By]
+
+			 * LCD_Erase
+
+	LCD_Fill_Rectangle (Thumb, 680 bytes, Stack size 48 bytes, st7789.o(.text.LCD_Fill_Rectangle))
+
+		[Stack]
+
+			Max Depth = 48			Call Chain = LCD_Fill_Rectangle
+
+
+		[Called By]
+
+			 * UI_Draw_Scope
+			 * UI_Update_Controls
+
+	LCD_GPIO_Init (Thumb, 292 bytes, Stack size 16 bytes, st7789.o(.text.LCD_GPIO_Init))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = LCD_GPIO_Init
+
+
+		[Called By]
+
+			 * LCD_Init
+
+	LCD_Init (Thumb, 84 bytes, Stack size 24 bytes, st7789.o(.text.LCD_Init))
+
+		[Stack]
+
+			Max Depth = 72			Call Chain = LCD_Init => LCD_TS_Init => Init_ADC => osMessageQueueNew
+
+
+		[Calls]
+
+			 * LCD_TS_Init
+			 * LCD_Controller_Init
+			 * LCD_GPIO_Init
+			 * PWM_Init
+			 * __aeabi_uidiv
+
+		[Called By]
+
+			 * main
+
+	LCD_Plot_Pixel (Thumb, 316 bytes, Stack size 28 bytes, st7789.o(.text.LCD_Plot_Pixel))
+
+		[Stack]
+
+			Max Depth = 28			Call Chain = LCD_Plot_Pixel
+
+
+		[Called By]
+
+			 * UI_Draw_Scope
+
+	LCD_Start_Rectangle (Thumb, 360 bytes, Stack size 36 bytes, st7789.o(.text.LCD_Start_Rectangle))
+
+		[Stack]
+
+			Max Depth = 36			Call Chain = LCD_Start_Rectangle
+
+
+		[Called By]
+
+			 * LCD_Text_PrintChar
+
+	LCD_TS_Init (Thumb, 8 bytes, Stack size 8 bytes, touchscreen.o(.text.LCD_TS_Init))
+
+		[Stack]
+
+			Max Depth = 48			Call Chain = LCD_TS_Init => Init_ADC => osMessageQueueNew
+
+
+		[Calls]
+
+			 * Init_ADC
+
+		[Called By]
+
+			 * LCD_Init
+
+	LCD_TS_Read (Thumb, 424 bytes, Stack size 48 bytes, touchscreen.o(.text.LCD_TS_Read))
+
+		[Stack]
+
+			Max Depth = 128			Call Chain = LCD_TS_Read => request_conversion => osMessageQueueGet => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osDelay
+			 * request_conversion
+			 * __aeabi_uidiv
+
+		[Called By]
+
+			 * Thread_Read_Touchscreen
+
+	LCD_Text_Init (Thumb, 92 bytes, Stack size 16 bytes, lcd_text.o(.text.LCD_Text_Init))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = LCD_Text_Init
+
+
+		[Called By]
+
+			 * main
+
+	LCD_Text_PrintChar (Thumb, 752 bytes, Stack size 48 bytes, lcd_text.o(.text.LCD_Text_PrintChar))
+
+		[Stack]
+
+			Max Depth = 84			Call Chain = LCD_Text_PrintChar => LCD_Start_Rectangle
+
+
+		[Calls]
+
+			 * LCD_Write_Rectangle_Pixel
+			 * LCD_Start_Rectangle
+
+		[Called By]
+
+			 * LCD_Text_PrintStr_RC
+
+	LCD_Text_PrintStr_RC (Thumb, 96 bytes, Stack size 24 bytes, lcd_text.o(.text.LCD_Text_PrintStr_RC))
+
+		[Stack]
+
+			Max Depth = 108			Call Chain = LCD_Text_PrintStr_RC => LCD_Text_PrintChar => LCD_Start_Rectangle
+
+
+		[Calls]
+
+			 * LCD_Text_PrintChar
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+			 * UI_Update_Controls
+			 * main
+
+	LCD_Text_Set_Colors (Thumb, 28 bytes, Stack size 0 bytes, lcd_text.o(.text.LCD_Text_Set_Colors))
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+			 * UI_Update_Controls
+
+	LCD_Write_Rectangle_Pixel (Thumb, 316 bytes, Stack size 20 bytes, st7789.o(.text.LCD_Write_Rectangle_Pixel))
+
+		[Stack]
+
+			Max Depth = 20			Call Chain = LCD_Write_Rectangle_Pixel
+
+
+		[Called By]
+
+			 * LCD_Text_PrintChar
+
+	Multiply_FX (Thumb, 24 bytes, Stack size 8 bytes, fx.o(.text.Multiply_FX))
+
+		[Stack]
+
+			Max Depth = 20			Call Chain = Multiply_FX => __aeabi_lmul
+
+
+		[Calls]
+
+			 * __aeabi_lmul
+
+		[Called By]
+
+			 * UpdatePID_FX
+
+	OS_Tick_AcknowledgeIRQ (Thumb, 8 bytes, Stack size 0 bytes, os_systick.o(.text.OS_Tick_AcknowledgeIRQ))
+
+		[Called By]
+
+			 * osRtxTick_Handler
+
+	OS_Tick_Enable (Thumb, 32 bytes, Stack size 0 bytes, os_systick.o(.text.OS_Tick_Enable))
+
+		[Called By]
+
+			 * svcRtxKernelStart
+
+	OS_Tick_GetIRQn (Thumb, 6 bytes, Stack size 0 bytes, os_systick.o(.text.OS_Tick_GetIRQn))
+
+		[Called By]
+
+			 * svcRtxKernelStart
+
+	OS_Tick_Setup (Thumb, 60 bytes, Stack size 16 bytes, os_systick.o(.text.OS_Tick_Setup))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = OS_Tick_Setup
+
+
+		[Calls]
+
+			 * __aeabi_uidiv
+
+		[Called By]
+
+			 * svcRtxKernelStart
+
+	PIT_IRQHandler (Thumb, 40 bytes, Stack size 8 bytes, timers.o(.text.PIT_IRQHandler))
+
+		[Stack]
+
+			Max Depth = 40			Call Chain = PIT_IRQHandler => Process_Profile_Sample => osThreadGetId
+
+
+		[Calls]
+
+			 * Process_Profile_Sample
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	PWM_Init (Thumb, 152 bytes, Stack size 28 bytes, timers.o(.text.PWM_Init))
+
+		[Stack]
+
+			Max Depth = 28			Call Chain = PWM_Init
+
+
+		[Called By]
+
+			 * LCD_Init
+			 * Init_Buck_HBLED
+
+	PWM_Set_Value (Thumb, 8 bytes, Stack size 0 bytes, timers.o(.text.PWM_Set_Value))
+
+		[Called By]
+
+			 * Control_DutyCycle_Handler
+			 * Control_HBLED
+
+	Process_Profile_Sample (Thumb, 112 bytes, Stack size 24 bytes, profile.o(.text.Process_Profile_Sample))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = Process_Profile_Sample => osThreadGetId
+
+
+		[Calls]
+
+			 * osThreadGetId
+
+		[Called By]
+
+			 * PIT_IRQHandler
+
+	ShortDelay (Thumb, 62 bytes, Stack size 4 bytes, delay.o(.text.ShortDelay))
+
+		[Stack]
+
+			Max Depth = 4			Call Chain = ShortDelay
+
+
+		[Called By]
+
+			 * read_full_xyz
+			 * read_status
+			 * mma_set_active
+			 * init_mma
+
+	Subtract_FX (Thumb, 4 bytes, Stack size 0 bytes, fx.o(.text.Subtract_FX))
+
+		[Called By]
+
+			 * UpdatePID_FX
+
+	SystemInit (Thumb, 268 bytes, Stack size 16 bytes, system_mkl25z4.o(.text.SystemInit))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = SystemInit
+
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(.text)
+
+	TPM0_IRQHandler (Thumb, 60 bytes, Stack size 16 bytes, timers.o(.text.TPM0_IRQHandler))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = TPM0_IRQHandler
+
+
+		[Address Reference Count : 1]
+			 * startup_mkl25z4.o(RESET)
+
+	Test_Fault (Thumb, 244 bytes, Stack size 24 bytes, fault.o(.text.Test_Fault))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = Test_Fault => osMessageQueuePut => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osDelay
+			 * osKernelLock
+			 * osThreadSetPriority
+			 * osThreadGetId
+			 * osMessageQueuePut
+			 * osMutexAcquire
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+
+	Thread_Draw_UI_Controls (Thumb, 56 bytes, Stack size 0 bytes, threads.o(.text.Thread_Draw_UI_Controls))
+
+		[Stack]
+
+			Max Depth = 200 + Unknown Stack Size
+			Call Chain = Thread_Draw_UI_Controls => UI_Update_Controls => UI_Update_Volatile_Field_Values => __2snprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * UI_Update_Controls
+			 * osDelayUntil
+			 * osKernelGetTickCount
+
+		[Address Reference Count : 1]
+			 * threads.o(.text.Create_OS_Objects)
+
+	Thread_Draw_Waveforms (Thumb, 56 bytes, Stack size 0 bytes, threads.o(.text.Thread_Draw_Waveforms))
+
+		[Stack]
+
+			Max Depth = 112			Call Chain = Thread_Draw_Waveforms => UI_Draw_Waveforms => UI_Draw_Scope => __aeabi_dmul
+
+
+		[Calls]
+
+			 * UI_Draw_Waveforms
+			 * osDelayUntil
+			 * osKernelGetTickCount
+
+		[Address Reference Count : 1]
+			 * threads.o(.text.Create_OS_Objects)
+
+	Thread_Fault_Injector (Thumb, 188 bytes, Stack size 48 bytes, fault.o(.text.Thread_Fault_Injector))
+
+		[Stack]
+
+			Max Depth = 176 + Unknown Stack Size
+			Call Chain = Thread_Fault_Injector => __2sprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * Test_Fault
+			 * LCD_Text_Set_Colors
+			 * osDelayUntil
+			 * osKernelGetTickCount
+			 * LCD_Text_PrintStr_RC
+			 * Control_RGB_LEDs
+			 * __2sprintf
+
+		[Address Reference Count : 1]
+			 * fault.o(.text.Fault_Init)
+
+	Thread_Read_Accelerometer (Thumb, 120 bytes, Stack size 0 bytes, threads.o(.text.Thread_Read_Accelerometer))
+
+		[Stack]
+
+			Max Depth = 216			Call Chain = Thread_Read_Accelerometer => convert_xyz_to_roll_pitch => atan2 => atan => __kernel_poly => __aeabi_dmul
+
+
+		[Calls]
+
+			 * convert_xyz_to_roll_pitch
+			 * read_full_xyz
+			 * read_status
+			 * mma_set_active
+			 * osDelayUntil
+			 * osKernelGetTickCount
+			 * __aeabi_f2iz
+
+		[Address Reference Count : 1]
+			 * threads.o(.text.Create_OS_Objects)
+
+	Thread_Read_Touchscreen (Thumb, 64 bytes, Stack size 8 bytes, threads.o(.text.Thread_Read_Touchscreen))
+
+		[Stack]
+
+			Max Depth = 168 + Unknown Stack Size
+			Call Chain = Thread_Read_Touchscreen => UI_Process_Touch => __2snprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * UI_Process_Touch
+			 * LCD_TS_Read
+			 * osDelayUntil
+			 * osKernelGetTickCount
+
+		[Address Reference Count : 1]
+			 * threads.o(.text.Create_OS_Objects)
+
+	Thread_Update_Setpoint (Thumb, 44 bytes, Stack size 0 bytes, threads.o(.text.Thread_Update_Setpoint))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = Thread_Update_Setpoint => Update_Set_Current => __aeabi_fmul
+
+
+		[Calls]
+
+			 * osDelayUntil
+			 * osKernelGetTickCount
+			 * Update_Set_Current
+
+		[Address Reference Count : 1]
+			 * threads.o(.text.Create_OS_Objects)
+
+	UI_Draw_Scope (Thumb, 208 bytes, Stack size 40 bytes, ui.o(.text.UI_Draw_Scope))
+
+		[Stack]
+
+			Max Depth = 96			Call Chain = UI_Draw_Scope => __aeabi_dmul
+
+
+		[Calls]
+
+			 * LCD_Plot_Pixel
+			 * LCD_Fill_Rectangle
+			 * __aeabi_i2d
+			 * __aeabi_d2iz
+			 * __aeabi_dmul
+
+		[Called By]
+
+			 * UI_Draw_Waveforms
+
+	UI_Draw_Waveforms (Thumb, 52 bytes, Stack size 16 bytes, ui.o(.text.UI_Draw_Waveforms))
+
+		[Stack]
+
+			Max Depth = 112			Call Chain = UI_Draw_Waveforms => UI_Draw_Scope => __aeabi_dmul
+
+
+		[Calls]
+
+			 * osMutexRelease
+			 * osMutexAcquire
+			 * UI_Draw_Scope
+
+		[Called By]
+
+			 * Thread_Draw_Waveforms
+
+	UI_Identify_Field (Thumb, 688 bytes, Stack size 40 bytes, ui.o(.text.UI_Identify_Field))
+
+		[Stack]
+
+			Max Depth = 52			Call Chain = UI_Identify_Field => strlen
+
+
+		[Calls]
+
+			 * strlen
+
+		[Called By]
+
+			 * UI_Process_Touch
+
+	UI_Process_Touch (Thumb, 600 bytes, Stack size 32 bytes, ui.o(.text.UI_Process_Touch))
+
+		[Stack]
+
+			Max Depth = 160 + Unknown Stack Size
+			Call Chain = UI_Process_Touch => __2snprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * UI_Identify_Field
+			 * __2snprintf
+
+		[Called By]
+
+			 * Thread_Read_Touchscreen
+
+	UI_Update_Controls (Thumb, 1188 bytes, Stack size 32 bytes, ui.o(.text.UI_Update_Controls))
+
+		[Stack]
+
+			Max Depth = 200 + Unknown Stack Size
+			Call Chain = UI_Update_Controls => UI_Update_Volatile_Field_Values => __2snprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * osMutexRelease
+			 * osMutexAcquire
+			 * LCD_Fill_Rectangle
+			 * LCD_Text_Set_Colors
+			 * UI_Update_Volatile_Field_Values
+			 * LCD_Text_PrintStr_RC
+			 * __2snprintf
+
+		[Called By]
+
+			 * Thread_Draw_UI_Controls
+
+	UI_Update_Volatile_Field_Values (Thumb, 472 bytes, Stack size 40 bytes, ui.o(.text.UI_Update_Volatile_Field_Values))
+
+		[Stack]
+
+			Max Depth = 168 + Unknown Stack Size
+			Call Chain = UI_Update_Volatile_Field_Values => __2snprintf => _printf_char_common => __printf
+
+
+		[Calls]
+
+			 * __2snprintf
+
+		[Called By]
+
+			 * UI_Update_Controls
+
+	UpdatePID_FX (Thumb, 92 bytes, Stack size 24 bytes, control.o(.text.UpdatePID_FX))
+
+		[Stack]
+
+			Max Depth = 44			Call Chain = UpdatePID_FX => Multiply_FX => __aeabi_lmul
+
+
+		[Calls]
+
+			 * Subtract_FX
+			 * Add_FX
+			 * Multiply_FX
+
+		[Called By]
+
+			 * Control_HBLED
+
+	Update_Set_Current (Thumb, 84 bytes, Stack size 8 bytes, control.o(.text.Update_Set_Current))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = Update_Set_Current => __aeabi_fmul
+
+
+		[Calls]
+
+			 * __aeabi_fmul
+			 * __aeabi_ui2f
+			 * __aeabi_f2uiz
+
+		[Called By]
+
+			 * Thread_Update_Setpoint
+
+	__user_perthread_libspace (Thumb, 128 bytes, Stack size 8 bytes, rtx_lib.o(.text.__user_perthread_libspace))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __user_perthread_libspace => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osRtxKernelErrorNotify
+			 * osKernelGetState
+			 * osThreadGetId
+
+		[Called By]
+
+			 * __aeabi_errno_addr
+
+	_mutex_acquire (Thumb, 44 bytes, Stack size 16 bytes, rtx_lib.o(.text._mutex_acquire), UNUSED, KEPT)
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = _mutex_acquire => osKernelGetState
+
+
+		[Calls]
+
+			 * osKernelGetState
+			 * osMutexAcquire
+
+	_mutex_free (Thumb, 10 bytes, Stack size 8 bytes, rtx_lib.o(.text._mutex_free), UNUSED, KEPT)
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = _mutex_free => osMutexDelete
+
+
+		[Calls]
+
+			 * osMutexDelete
+
+	_mutex_initialize (Thumb, 34 bytes, Stack size 16 bytes, rtx_lib.o(.text._mutex_initialize), UNUSED, KEPT)
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = _mutex_initialize => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osRtxKernelErrorNotify
+			 * osMutexNew
+
+	_mutex_release (Thumb, 40 bytes, Stack size 16 bytes, rtx_lib.o(.text._mutex_release), UNUSED, KEPT)
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = _mutex_release => osKernelGetState
+
+
+		[Calls]
+
+			 * osKernelGetState
+			 * osMutexRelease
+
+	_platform_post_stackheap_init (Thumb, 8 bytes, Stack size 8 bytes, rtx_lib.o(.text._platform_post_stackheap_init))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = _platform_post_stackheap_init => osKernelInitialize
+
+
+		[Calls]
+
+			 * osKernelInitialize
+
+		[Called By]
+
+			 * __rt_entry_postsh_1
+
+	convert_xyz_to_roll_pitch (Thumb, 260 bytes, Stack size 40 bytes, mma8451.o(.text.convert_xyz_to_roll_pitch))
+
+		[Stack]
+
+			Max Depth = 216			Call Chain = convert_xyz_to_roll_pitch => atan2 => atan => __kernel_poly => __aeabi_dmul
+
+
+		[Calls]
+
+			 * __aeabi_i2d
+			 * __aeabi_ddiv
+			 * __aeabi_dadd
+			 * __aeabi_d2f
+			 * sqrt
+			 * atan2
+			 * __aeabi_fmul
+			 * __aeabi_fcmpge
+			 * __aeabi_fadd
+			 * __aeabi_f2d
+			 * __aeabi_dmul
+
+		[Called By]
+
+			 * Thread_Read_Accelerometer
+
+	i2c_busy (Thumb, 176 bytes, Stack size 20 bytes, i2c.o(.text.i2c_busy))
+
+		[Stack]
+
+			Max Depth = 20			Call Chain = i2c_busy
+
+
+		[Called By]
+
+			 * i2c_repeated_read
+			 * i2c_read_setup
+			 * i2c_write_byte
+			 * i2c_read_byte
+
+	i2c_init (Thumb, 64 bytes, Stack size 0 bytes, i2c.o(.text.i2c_init))
+
+		[Called By]
+
+			 * main
+
+	i2c_read_byte (Thumb, 376 bytes, Stack size 32 bytes, i2c.o(.text.i2c_read_byte))
+
+		[Stack]
+
+			Max Depth = 52			Call Chain = i2c_read_byte => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_busy
+
+		[Called By]
+
+			 * read_status
+			 * mma_set_active
+			 * init_mma
+
+	i2c_read_setup (Thumb, 268 bytes, Stack size 24 bytes, i2c.o(.text.i2c_read_setup))
+
+		[Stack]
+
+			Max Depth = 44			Call Chain = i2c_read_setup => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_busy
+
+		[Called By]
+
+			 * read_full_xyz
+
+	i2c_repeated_read (Thumb, 124 bytes, Stack size 24 bytes, i2c.o(.text.i2c_repeated_read))
+
+		[Stack]
+
+			Max Depth = 44			Call Chain = i2c_repeated_read => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_busy
+
+		[Called By]
+
+			 * read_full_xyz
+
+	i2c_start (Thumb, 20 bytes, Stack size 0 bytes, i2c.o(.text.i2c_start))
+
+		[Called By]
+
+			 * read_full_xyz
+
+	i2c_write_byte (Thumb, 276 bytes, Stack size 32 bytes, i2c.o(.text.i2c_write_byte))
+
+		[Stack]
+
+			Max Depth = 52			Call Chain = i2c_write_byte => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_busy
+
+		[Called By]
+
+			 * mma_set_active
+			 * init_mma
+
+	init_mma (Thumb, 124 bytes, Stack size 24 bytes, mma8451.o(.text.init_mma))
+
+		[Stack]
+
+			Max Depth = 76			Call Chain = init_mma => i2c_write_byte => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_write_byte
+			 * i2c_read_byte
+			 * ShortDelay
+			 * Delay
+
+		[Called By]
+
+			 * main
+
+	main (Thumb, 128 bytes, Stack size 16 bytes, main.o(.text.main))
+
+		[Stack]
+
+			Max Depth = 124			Call Chain = main => LCD_Text_PrintStr_RC => LCD_Text_PrintChar => LCD_Start_Rectangle
+
+
+		[Calls]
+
+			 * osKernelStart
+			 * Create_OS_Objects
+			 * Fault_Init
+			 * osKernelInitialize
+			 * init_mma
+			 * i2c_init
+			 * LCD_Text_PrintStr_RC
+			 * LCD_Erase
+			 * LCD_Text_Init
+			 * LCD_Init
+			 * Control_RGB_LEDs
+			 * Init_RGB_LEDs
+			 * Delay
+			 * Init_Debug_Signals
+			 * Init_Buck_HBLED
+
+		[Called By]
+
+			 * __rt_entry_main
+
+	mma_set_active (Thumb, 58 bytes, Stack size 24 bytes, mma8451.o(.text.mma_set_active))
+
+		[Stack]
+
+			Max Depth = 76			Call Chain = mma_set_active => i2c_write_byte => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_write_byte
+			 * i2c_read_byte
+			 * ShortDelay
+
+		[Called By]
+
+			 * Thread_Read_Accelerometer
+
+	osDelay (Thumb, 36 bytes, Stack size 8 bytes, rtx_delay.o(.text.osDelay))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osDelay
+
+
+		[Called By]
+
+			 * Test_Fault
+			 * LCD_TS_Read
+
+	osDelayUntil (Thumb, 36 bytes, Stack size 8 bytes, rtx_delay.o(.text.osDelayUntil))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osDelayUntil
+
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+			 * Thread_Read_Accelerometer
+			 * Thread_Update_Setpoint
+			 * Thread_Draw_UI_Controls
+			 * Thread_Draw_Waveforms
+			 * Thread_Read_Touchscreen
+
+	osKernelGetState (Thumb, 40 bytes, Stack size 8 bytes, rtx_kernel.o(.text.osKernelGetState))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osKernelGetState
+
+
+		[Called By]
+
+			 * _mutex_release
+			 * _mutex_acquire
+			 * __user_perthread_libspace
+
+	osKernelGetTickCount (Thumb, 32 bytes, Stack size 8 bytes, rtx_kernel.o(.text.osKernelGetTickCount))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osKernelGetTickCount
+
+
+		[Called By]
+
+			 * Thread_Fault_Injector
+			 * Thread_Read_Accelerometer
+			 * Thread_Update_Setpoint
+			 * Thread_Draw_UI_Controls
+			 * Thread_Draw_Waveforms
+			 * Thread_Read_Touchscreen
+
+	osKernelInitialize (Thumb, 36 bytes, Stack size 8 bytes, rtx_kernel.o(.text.osKernelInitialize))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osKernelInitialize
+
+
+		[Calls]
+
+			 * osRtxKernelBeforeInit
+
+		[Called By]
+
+			 * _platform_post_stackheap_init
+			 * main
+
+	osKernelLock (Thumb, 32 bytes, Stack size 8 bytes, rtx_kernel.o(.text.osKernelLock))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osKernelLock
+
+
+		[Called By]
+
+			 * Test_Fault
+
+	osKernelStart (Thumb, 32 bytes, Stack size 8 bytes, rtx_kernel.o(.text.osKernelStart))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osKernelStart
+
+
+		[Called By]
+
+			 * main
+
+	osMessageQueueGet (Thumb, 112 bytes, Stack size 24 bytes, rtx_msgqueue.o(.text.osMessageQueueGet))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = osMessageQueueGet => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * __aeabi_memcpy
+			 * osRtxPostProcess
+			 * MessageQueueGet
+
+		[Called By]
+
+			 * osRtxTimerThread
+			 * request_conversion
+			 * ADC0_IRQHandler
+
+	osMessageQueueNew (Thumb, 32 bytes, Stack size 16 bytes, rtx_msgqueue.o(.text.osMessageQueueNew))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osMessageQueueNew
+
+
+		[Called By]
+
+			 * Init_ADC
+
+	osMessageQueuePut (Thumb, 112 bytes, Stack size 24 bytes, rtx_msgqueue.o(.text.osMessageQueuePut))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = osMessageQueuePut => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * __aeabi_memcpy
+			 * osRtxPostProcess
+			 * osRtxMemoryPoolAlloc
+
+		[Called By]
+
+			 * Test_Fault
+			 * request_conversion
+			 * ADC0_IRQHandler
+			 * osRtxTimerTick
+
+	osMutexAcquire (Thumb, 36 bytes, Stack size 8 bytes, rtx_mutex.o(.text.osMutexAcquire))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osMutexAcquire
+
+
+		[Called By]
+
+			 * _mutex_acquire
+			 * Test_Fault
+			 * UI_Update_Controls
+			 * UI_Draw_Waveforms
+
+	osMutexDelete (Thumb, 36 bytes, Stack size 8 bytes, rtx_mutex.o(.text.osMutexDelete), UNUSED, KEPT)
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osMutexDelete
+
+
+		[Called By]
+
+			 * _mutex_free
+
+	osMutexNew (Thumb, 32 bytes, Stack size 8 bytes, rtx_mutex.o(.text.osMutexNew))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osMutexNew
+
+
+		[Called By]
+
+			 * _mutex_initialize
+			 * LCD_Create_OS_Objects
+
+	osMutexRelease (Thumb, 36 bytes, Stack size 8 bytes, rtx_mutex.o(.text.osMutexRelease))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osMutexRelease
+
+
+		[Called By]
+
+			 * _mutex_release
+			 * UI_Update_Controls
+			 * UI_Draw_Waveforms
+
+	osRtxErrorNotify (Thumb, 2 bytes, Stack size 0 bytes, rtx_config.o(.text.osRtxErrorNotify))
+
+		[Calls]
+
+			 * osRtxErrorNotify
+
+		[Called By]
+
+			 * osRtxKernelErrorNotify
+			 * osRtxErrorNotify
+
+	osRtxIdleThread (Thumb, 24 bytes, Stack size 0 bytes, rtx_config.o(.text.osRtxIdleThread))
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.osRtxThreadStartup)
+
+	osRtxKernelBeforeInit (Thumb, 2 bytes, Stack size 0 bytes, rtx_kernel.o(.text.osRtxKernelBeforeInit))
+
+		[Called By]
+
+			 * osKernelInitialize
+
+	osRtxKernelErrorNotify (Thumb, 8 bytes, Stack size 8 bytes, rtx_kernel.o(.text.osRtxKernelErrorNotify))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osRtxErrorNotify
+
+		[Called By]
+
+			 * _mutex_initialize
+			 * __user_perthread_libspace
+			 * osRtxTimerTick
+			 * osRtxPostProcess
+
+	osRtxMemoryAlloc (Thumb, 120 bytes, Stack size 28 bytes, rtx_memory.o(.text.osRtxMemoryAlloc))
+
+		[Stack]
+
+			Max Depth = 28			Call Chain = osRtxMemoryAlloc
+
+
+		[Called By]
+
+			 * svcRtxThreadNew
+			 * svcRtxMutexNew
+			 * svcRtxMessageQueueNew
+
+	osRtxMemoryFree (Thumb, 76 bytes, Stack size 16 bytes, rtx_memory.o(.text.osRtxMemoryFree))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osRtxMemoryFree
+
+
+		[Called By]
+
+			 * svcRtxThreadNew
+			 * osRtxThreadFree
+			 * svcRtxMutexDelete
+			 * svcRtxMessageQueueNew
+
+	osRtxMemoryInit (Thumb, 48 bytes, Stack size 8 bytes, rtx_memory.o(.text.osRtxMemoryInit))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osRtxMemoryInit
+
+
+		[Called By]
+
+			 * svcRtxKernelInitialize
+
+		[Address Reference Count : 1]
+			 * rtx_kernel.o(.text.svcRtxKernelInitialize)
+
+	osRtxMemoryPoolAlloc (Thumb, 42 bytes, Stack size 0 bytes, rtx_mempool.o(.text.osRtxMemoryPoolAlloc))
+
+		[Called By]
+
+			 * osMessageQueuePut
+			 * svcRtxThreadNew
+			 * svcRtxMutexNew
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * osRtxMessageQueuePostProcess
+			 * svcRtxMessageQueueNew
+
+	osRtxMemoryPoolFree (Thumb, 54 bytes, Stack size 8 bytes, rtx_mempool.o(.text.osRtxMemoryPoolFree))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osRtxMemoryPoolFree
+
+
+		[Called By]
+
+			 * svcRtxThreadNew
+			 * osRtxThreadFree
+			 * svcRtxMutexDelete
+			 * svcRtxMessageQueueGet
+			 * osRtxMessageQueuePostProcess
+			 * svcRtxMessageQueueNew
+
+	osRtxMemoryPoolInit (Thumb, 60 bytes, Stack size 16 bytes, rtx_mempool.o(.text.osRtxMemoryPoolInit))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osRtxMemoryPoolInit
+
+
+		[Called By]
+
+			 * svcRtxMessageQueueNew
+			 * svcRtxKernelInitialize
+
+	osRtxMessageQueueTimerSetup (Thumb, 32 bytes, Stack size 8 bytes, rtx_msgqueue.o(.text.osRtxMessageQueueTimerSetup))
+
+		[Stack]
+
+			Max Depth = 84			Call Chain = osRtxMessageQueueTimerSetup => svcRtxMessageQueueNew => osRtxMemoryAlloc
+
+
+		[Calls]
+
+			 * svcRtxMessageQueueNew
+
+		[Called By]
+
+			 * osRtxTimerSetup
+
+	osRtxMutexOwnerRelease (Thumb, 68 bytes, Stack size 24 bytes, rtx_mutex.o(.text.osRtxMutexOwnerRelease))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = osRtxMutexOwnerRelease => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadWaitExit
+			 * osRtxThreadListGet
+
+		[Called By]
+
+			 * svcRtxThreadExit
+
+	osRtxMutexOwnerRestore (Thumb, 72 bytes, Stack size 16 bytes, rtx_mutex.o(.text.osRtxMutexOwnerRestore))
+
+		[Stack]
+
+			Max Depth = 48			Call Chain = osRtxMutexOwnerRestore => osRtxThreadListSort => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadListSort
+
+		[Called By]
+
+			 * osRtxThreadDelayTick
+
+	osRtxPendSV_Handler (Thumb, 96 bytes, Stack size 16 bytes, rtx_system.o(.text.osRtxPendSV_Handler))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = osRtxPendSV_Handler => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadDispatch
+
+		[Called By]
+
+			 * PendSV_Handler
+
+	osRtxPostProcess (Thumb, 96 bytes, Stack size 24 bytes, rtx_system.o(.text.osRtxPostProcess))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osRtxKernelErrorNotify
+
+		[Called By]
+
+			 * osMessageQueueGet
+			 * osMessageQueuePut
+
+	osRtxThreadBeforeFree (Thumb, 52 bytes, Stack size 0 bytes, rtx_lib.o(.text.osRtxThreadBeforeFree))
+
+		[Called By]
+
+			 * osRtxThreadFree
+
+	osRtxThreadDelayRemove (Thumb, 68 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadDelayRemove))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osRtxThreadDelayRemove
+
+
+		[Called By]
+
+			 * osRtxThreadWaitExit
+
+	osRtxThreadDelayTick (Thumb, 80 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadDelayTick))
+
+		[Stack]
+
+			Max Depth = 64			Call Chain = osRtxThreadDelayTick => osRtxMutexOwnerRestore => osRtxThreadListSort => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadReadyPut
+			 * osRtxThreadListRemove
+			 * osRtxMutexOwnerRestore
+
+		[Called By]
+
+			 * osRtxTick_Handler
+
+	osRtxThreadDestroy (Thumb, 40 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadDestroy))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = osRtxThreadDestroy => osRtxThreadFree => osRtxMemoryFree
+
+
+		[Calls]
+
+			 * osRtxThreadFree
+
+		[Called By]
+
+			 * svcRtxThreadExit
+
+	osRtxThreadDispatch (Thumb, 76 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadDispatch))
+
+		[Stack]
+
+			Max Depth = 40			Call Chain = osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadReadyPut
+			 * osRtxThreadListRemove
+			 * osRtxThreadBlock
+			 * osRtxThreadSwitch
+
+		[Called By]
+
+			 * svcRtxThreadSetPriority
+			 * svcRtxThreadNew
+			 * svcRtxMutexDelete
+			 * svcRtxMutexRelease
+			 * osRtxThreadWaitExit
+			 * osRtxTick_Handler
+			 * osRtxPendSV_Handler
+
+	osRtxThreadJoinWakeup (Thumb, 32 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadJoinWakeup))
+
+		[Stack]
+
+			Max Depth = 64			Call Chain = osRtxThreadJoinWakeup => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadWaitExit
+
+		[Called By]
+
+			 * svcRtxThreadExit
+
+	osRtxThreadListGet (Thumb, 20 bytes, Stack size 0 bytes, rtx_thread.o(.text.osRtxThreadListGet))
+
+		[Called By]
+
+			 * osRtxMutexOwnerRelease
+			 * svcRtxMutexDelete
+			 * svcRtxMutexRelease
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * osRtxMessageQueuePostProcess
+			 * svcRtxKernelStart
+
+	osRtxThreadListPut (Thumb, 44 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadListPut))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osRtxThreadListPut
+
+
+		[Called By]
+
+			 * osRtxThreadReadyPut
+			 * osRtxThreadListSort
+			 * svcRtxMutexAcquire
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+
+	osRtxThreadListRemove (Thumb, 22 bytes, Stack size 0 bytes, rtx_thread.o(.text.osRtxThreadListRemove))
+
+		[Called By]
+
+			 * osRtxThreadListSort
+			 * osRtxThreadDispatch
+			 * osRtxThreadDelayTick
+			 * osRtxTick_Handler
+
+	osRtxThreadListSort (Thumb, 36 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadListSort))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = osRtxThreadListSort => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadListRemove
+			 * osRtxThreadListPut
+
+		[Called By]
+
+			 * svcRtxThreadSetPriority
+			 * osRtxMutexOwnerRestore
+			 * svcRtxMutexDelete
+			 * svcRtxMutexAcquire
+
+	osRtxThreadReadyPut (Thumb, 20 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadReadyPut))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadListPut
+
+		[Called By]
+
+			 * osRtxThreadWaitExit
+			 * osRtxThreadDispatch
+			 * osRtxThreadDelayTick
+			 * osRtxTick_Handler
+
+	osRtxThreadRegPtr (Thumb, 6 bytes, Stack size 0 bytes, rtx_thread.o(.text.osRtxThreadRegPtr))
+
+		[Called By]
+
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * osRtxMessageQueuePostProcess
+
+	osRtxThreadStartup (Thumb, 56 bytes, Stack size 24 bytes, rtx_thread.o(.text.osRtxThreadStartup))
+
+		[Stack]
+
+			Max Depth = 112			Call Chain = osRtxThreadStartup => svcRtxThreadNew => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * svcRtxThreadNew
+
+		[Called By]
+
+			 * svcRtxKernelStart
+
+	osRtxThreadSwitch (Thumb, 32 bytes, Stack size 0 bytes, rtx_thread.o(.text.osRtxThreadSwitch))
+
+		[Called By]
+
+			 * svcRtxThreadExit
+			 * osRtxThreadDispatch
+			 * svcRtxKernelStart
+			 * osRtxThreadWaitEnter
+			 * osRtxTick_Handler
+
+	osRtxThreadWaitEnter (Thumb, 56 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadWaitEnter))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = osRtxThreadWaitEnter => osRtxThreadDelayInsert
+
+
+		[Calls]
+
+			 * osRtxThreadDelayInsert
+			 * osRtxThreadSwitch
+
+		[Called By]
+
+			 * svcRtxMutexAcquire
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * svcRtxDelayUntil
+			 * svcRtxDelay
+
+	osRtxThreadWaitExit (Thumb, 34 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadWaitExit))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadDelayRemove
+			 * osRtxThreadReadyPut
+			 * osRtxThreadDispatch
+
+		[Called By]
+
+			 * osRtxThreadJoinWakeup
+			 * osRtxThreadPostProcess
+			 * osRtxMutexOwnerRelease
+			 * svcRtxMutexDelete
+			 * svcRtxMutexRelease
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * osRtxMessageQueuePostProcess
+
+	osRtxTick_Handler (Thumb, 120 bytes, Stack size 16 bytes, rtx_system.o(.text.osRtxTick_Handler))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = osRtxTick_Handler => osRtxThreadDelayTick => osRtxMutexOwnerRestore => osRtxThreadListSort => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadReadyPut
+			 * osRtxThreadListRemove
+			 * osRtxThreadDispatch
+			 * osRtxThreadDelayTick
+			 * osRtxThreadSwitch
+			 * OS_Tick_AcknowledgeIRQ
+
+		[Called By]
+
+			 * SysTick_Handler
+
+	osRtxTimerSetup (Thumb, 28 bytes, Stack size 8 bytes, rtx_timer.o(.text.osRtxTimerSetup))
+
+		[Stack]
+
+			Max Depth = 92			Call Chain = osRtxTimerSetup => osRtxMessageQueueTimerSetup => svcRtxMessageQueueNew => osRtxMemoryAlloc
+
+
+		[Calls]
+
+			 * osRtxMessageQueueTimerSetup
+
+		[Address Reference Count : 1]
+			 * rtx_lib.o(.rodata)
+
+	osRtxTimerThread (Thumb, 28 bytes, Stack size 8 bytes, rtx_timer.o(.text.osRtxTimerThread))
+
+		[Stack]
+
+			Max Depth = 64			Call Chain = osRtxTimerThread => osMessageQueueGet => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osMessageQueueGet
+
+		[Address Reference Count : 1]
+			 * rtx_lib.o(.rodata)
+
+	osThreadExit (Thumb, 8 bytes, Stack size 0 bytes, rtx_thread.o(.text.osThreadExit))
+
+		[Called By]
+
+			 * osThreadEntry
+
+	osThreadGetId (Thumb, 32 bytes, Stack size 8 bytes, rtx_thread.o(.text.osThreadGetId))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osThreadGetId
+
+
+		[Called By]
+
+			 * __user_perthread_libspace
+			 * Test_Fault
+			 * Process_Profile_Sample
+
+	osThreadNew (Thumb, 32 bytes, Stack size 16 bytes, rtx_thread.o(.text.osThreadNew))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osThreadNew
+
+
+		[Called By]
+
+			 * Create_OS_Objects
+			 * Fault_Init
+
+	osThreadSetPriority (Thumb, 36 bytes, Stack size 8 bytes, rtx_thread.o(.text.osThreadSetPriority))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = osThreadSetPriority
+
+
+		[Called By]
+
+			 * Test_Fault
+
+	read_full_xyz (Thumb, 104 bytes, Stack size 24 bytes, mma8451.o(.text.read_full_xyz))
+
+		[Stack]
+
+			Max Depth = 68			Call Chain = read_full_xyz => i2c_repeated_read => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_repeated_read
+			 * i2c_read_setup
+			 * i2c_start
+			 * ShortDelay
+
+		[Called By]
+
+			 * Thread_Read_Accelerometer
+
+	read_status (Thumb, 22 bytes, Stack size 8 bytes, mma8451.o(.text.read_status))
+
+		[Stack]
+
+			Max Depth = 60			Call Chain = read_status => i2c_read_byte => i2c_busy
+
+
+		[Calls]
+
+			 * i2c_read_byte
+			 * ShortDelay
+
+		[Called By]
+
+			 * Thread_Read_Accelerometer
+
+	request_conversion (Thumb, 108 bytes, Stack size 24 bytes, adc.o(.text.request_conversion))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = request_conversion => osMessageQueueGet => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osMessageQueueGet
+			 * osMessageQueuePut
+
+		[Called By]
+
+			 * LCD_TS_Read
+
+	__aeabi_uidiv (Thumb, 68 bytes, Stack size 0 bytes, aeabi_sdivfast.o(.text_divfast))
+
+		[Called By]
+
+			 * LCD_TS_Read
+			 * LCD_Init
+			 * OS_Tick_Setup
+
+	__aeabi_idiv (Thumb, 434 bytes, Stack size 8 bytes, aeabi_sdivfast.o(.text_divfast), UNUSED)
+
+	__ARM_fpclassify (Thumb, 40 bytes, Stack size 0 bytes, fpclassify.o(i.__ARM_fpclassify))
+
+		[Called By]
+
+			 * atan
+
+	__kernel_poly (Thumb, 172 bytes, Stack size 24 bytes, poly.o(i.__kernel_poly))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = __kernel_poly => __aeabi_dmul
+
+
+		[Calls]
+
+			 * __aeabi_dadd
+			 * __aeabi_dmul
+
+		[Called By]
+
+			 * atan
+
+	__mathlib_dbl_infnan (Thumb, 10 bytes, Stack size 8 bytes, dunder.o(i.__mathlib_dbl_infnan))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = __mathlib_dbl_infnan => __ARM_scalbn
+
+
+		[Calls]
+
+			 * __ARM_scalbn
+
+		[Called By]
+
+			 * atan
+
+	__mathlib_dbl_infnan2 (Thumb, 8 bytes, Stack size 8 bytes, dunder.o(i.__mathlib_dbl_infnan2))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __mathlib_dbl_infnan2 => __aeabi_dadd
+
+
+		[Calls]
+
+			 * __aeabi_dadd
+
+		[Called By]
+
+			 * atan2
+
+	__mathlib_dbl_underflow (Thumb, 14 bytes, Stack size 8 bytes, dunder.o(i.__mathlib_dbl_underflow))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = __mathlib_dbl_underflow => __ARM_scalbn
+
+
+		[Calls]
+
+			 * __ARM_scalbn
+
+		[Called By]
+
+			 * atan
+
+	__aeabi_fcmpge (Thumb, 0 bytes, Stack size 8 bytes, fcmp.o(i._fgeq))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = __aeabi_fcmpge
+
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+			 * Control_HBLED
+
+	_fgeq (Thumb, 22 bytes, Stack size 8 bytes, fcmp.o(i._fgeq), UNUSED)
+
+		[Calls]
+
+			 * _fcmpge
+
+	__aeabi_fcmpgt (Thumb, 0 bytes, Stack size 8 bytes, fcmp.o(i._fgr))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = __aeabi_fcmpgt
+
+
+		[Called By]
+
+			 * Control_HBLED
+
+	_fgr (Thumb, 22 bytes, Stack size 8 bytes, fcmp.o(i._fgr), UNUSED)
+
+		[Calls]
+
+			 * _fcmpge
+
+	_is_digit (Thumb, 14 bytes, Stack size 0 bytes, __printf_wp.o(i._is_digit))
+
+		[Called By]
+
+			 * __printf
+
+	atan (Thumb, 472 bytes, Stack size 56 bytes, atan.o(i.atan))
+
+		[Stack]
+
+			Max Depth = 136			Call Chain = atan => __kernel_poly => __aeabi_dmul
+
+
+		[Calls]
+
+			 * __aeabi_ddiv
+			 * __aeabi_drsub
+			 * __aeabi_dsub
+			 * __aeabi_dadd
+			 * __kernel_poly
+			 * __ARM_fpclassify
+			 * __ARM_scalbn
+			 * __mathlib_dbl_underflow
+			 * __mathlib_dbl_infnan
+			 * __aeabi_dmul
+
+		[Called By]
+
+			 * atan2
+
+	atan2 (Thumb, 372 bytes, Stack size 40 bytes, atan2.o(i.atan2))
+
+		[Stack]
+
+			Max Depth = 176			Call Chain = atan2 => atan => __kernel_poly => __aeabi_dmul
+
+
+		[Calls]
+
+			 * __aeabi_ddiv
+			 * __aeabi_drsub
+			 * __aeabi_dsub
+			 * __mathlib_dbl_infnan2
+			 * atan
+			 * __aeabi_cdcmpeq
+			 * __set_errno
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+
+	sqrt (Thumb, 66 bytes, Stack size 24 bytes, sqrt.o(i.sqrt))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = sqrt => __set_errno => __aeabi_errno_addr => __user_perthread_libspace => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * _dsqrt
+			 * __set_errno
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+
+	__aeabi_cdcmpeq (Thumb, 0 bytes, Stack size 24 bytes, deqf.o(x$fpl$deqf))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = __aeabi_cdcmpeq
+
+
+		[Called By]
+
+			 * atan2
+
+	_dcmpeq (Thumb, 94 bytes, Stack size 24 bytes, deqf.o(x$fpl$deqf), UNUSED)
+
+		[Calls]
+
+			 * __fpl_dcmp_InfNaN
+
+	__aeabi_fadd (Thumb, 0 bytes, Stack size 16 bytes, faddsub.o(x$fpl$fadd))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __aeabi_fadd
+
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+			 * Control_HBLED
+
+	_fadd (Thumb, 134 bytes, Stack size 16 bytes, faddsub.o(x$fpl$fadd), UNUSED)
+
+		[Calls]
+
+			 * _fsub1
+
+	_fcmpge (Thumb, 78 bytes, Stack size 8 bytes, fgef.o(x$fpl$fgeqf), UNUSED)
+
+		[Calls]
+
+			 * __fpl_fcmp_InfNaN
+
+		[Called By]
+
+			 * _fgr
+			 * _fgeq
+
+	__aeabi_fmul (Thumb, 0 bytes, Stack size 16 bytes, fmul.o(x$fpl$fmul))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __aeabi_fmul
+
+
+		[Called By]
+
+			 * convert_xyz_to_roll_pitch
+			 * Update_Set_Current
+			 * Control_HBLED
+
+	_fmul (Thumb, 172 bytes, Stack size 16 bytes, fmul.o(x$fpl$fmul), UNUSED)
+
+	__aeabi_fsub (Thumb, 0 bytes, Stack size 16 bytes, faddsub.o(x$fpl$fsub))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = __aeabi_fsub
+
+
+		[Called By]
+
+			 * Control_HBLED
+
+	_fsub (Thumb, 204 bytes, Stack size 16 bytes, faddsub.o(x$fpl$fsub), UNUSED)
+
+		[Calls]
+
+			 * _fadd1
+
+
+Local Symbols
+
+	svcRtxDelay (Thumb, 24 bytes, Stack size 8 bytes, rtx_delay.o(.text.svcRtxDelay))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = svcRtxDelay => osRtxThreadWaitEnter => osRtxThreadDelayInsert
+
+
+		[Calls]
+
+			 * osRtxThreadWaitEnter
+
+		[Address Reference Count : 1]
+			 * rtx_delay.o(.text.osDelay)
+
+	svcRtxDelayUntil (Thumb, 32 bytes, Stack size 8 bytes, rtx_delay.o(.text.svcRtxDelayUntil))
+
+		[Stack]
+
+			Max Depth = 32			Call Chain = svcRtxDelayUntil => osRtxThreadWaitEnter => osRtxThreadDelayInsert
+
+
+		[Calls]
+
+			 * osRtxThreadWaitEnter
+
+		[Address Reference Count : 1]
+			 * rtx_delay.o(.text.osDelayUntil)
+
+	svcRtxKernelInitialize (Thumb, 316 bytes, Stack size 32 bytes, rtx_kernel.o(.text.svcRtxKernelInitialize))
+
+		[Stack]
+
+			Max Depth = 48			Call Chain = svcRtxKernelInitialize => osRtxMemoryPoolInit
+
+
+		[Calls]
+
+			 * __aeabi_memclr4
+			 * osRtxMemoryPoolInit
+			 * osRtxMemoryInit
+
+		[Address Reference Count : 1]
+			 * rtx_kernel.o(.text.osKernelInitialize)
+
+	svcRtxKernelGetState (Thumb, 8 bytes, Stack size 0 bytes, rtx_kernel.o(.text.svcRtxKernelGetState))
+
+		[Address Reference Count : 1]
+			 * rtx_kernel.o(.text.osKernelGetState)
+
+	svcRtxKernelStart (Thumb, 92 bytes, Stack size 16 bytes, rtx_kernel.o(.text.svcRtxKernelStart))
+
+		[Stack]
+
+			Max Depth = 128			Call Chain = svcRtxKernelStart => osRtxThreadStartup => svcRtxThreadNew => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadSwitch
+			 * osRtxThreadListGet
+			 * osRtxThreadStartup
+			 * OS_Tick_GetIRQn
+			 * OS_Tick_Enable
+			 * OS_Tick_Setup
+
+		[Address Reference Count : 1]
+			 * rtx_kernel.o(.text.osKernelStart)
+
+	svcRtxKernelLock (Thumb, 32 bytes, Stack size 0 bytes, rtx_kernel.o(.text.svcRtxKernelLock))
+
+		[Address Reference Count : 1]
+			 * rtx_kernel.o(.text.osKernelLock)
+
+	svcRtxKernelGetTickCount (Thumb, 8 bytes, Stack size 0 bytes, rtx_kernel.o(.text.svcRtxKernelGetTickCount))
+
+		[Address Reference Count : 1]
+			 * rtx_kernel.o(.text.osKernelGetTickCount)
+
+	svcRtxMessageQueueNew (Thumb, 444 bytes, Stack size 48 bytes, rtx_msgqueue.o(.text.svcRtxMessageQueueNew))
+
+		[Stack]
+
+			Max Depth = 76			Call Chain = svcRtxMessageQueueNew => osRtxMemoryAlloc
+
+
+		[Calls]
+
+			 * __aeabi_memclr
+			 * osRtxMemoryFree
+			 * osRtxMemoryPoolFree
+			 * osRtxMemoryAlloc
+			 * osRtxMemoryPoolAlloc
+			 * osRtxMemoryPoolInit
+
+		[Called By]
+
+			 * osRtxMessageQueueTimerSetup
+
+		[Address Reference Count : 1]
+			 * rtx_msgqueue.o(.text.osMessageQueueNew)
+
+	osRtxMessageQueuePostProcess (Thumb, 212 bytes, Stack size 24 bytes, rtx_msgqueue.o(.text.osRtxMessageQueuePostProcess))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = osRtxMessageQueuePostProcess => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * __aeabi_memcpy
+			 * osRtxThreadRegPtr
+			 * osRtxThreadWaitExit
+			 * osRtxMemoryPoolFree
+			 * osRtxMemoryPoolAlloc
+			 * MessageQueuePut
+			 * osRtxThreadListGet
+
+		[Address Reference Count : 1]
+			 * rtx_msgqueue.o(.text.svcRtxMessageQueueNew)
+
+	svcRtxMessageQueuePut (Thumb, 172 bytes, Stack size 24 bytes, rtx_msgqueue.o(.text.svcRtxMessageQueuePut))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = svcRtxMessageQueuePut => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * __aeabi_memcpy
+			 * osRtxThreadListPut
+			 * osRtxThreadRegPtr
+			 * osRtxThreadWaitExit
+			 * osRtxMemoryPoolAlloc
+			 * MessageQueuePut
+			 * osRtxThreadListGet
+			 * osRtxThreadWaitEnter
+
+		[Address Reference Count : 1]
+			 * rtx_msgqueue.o(.text.osMessageQueuePut)
+
+	MessageQueueGet (Thumb, 66 bytes, Stack size 8 bytes, rtx_msgqueue.o(.text.MessageQueueGet))
+
+		[Stack]
+
+			Max Depth = 8			Call Chain = MessageQueueGet
+
+
+		[Called By]
+
+			 * osMessageQueueGet
+			 * svcRtxMessageQueueGet
+
+	svcRtxMessageQueueGet (Thumb, 224 bytes, Stack size 24 bytes, rtx_msgqueue.o(.text.svcRtxMessageQueueGet))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = svcRtxMessageQueueGet => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * __aeabi_memcpy
+			 * osRtxThreadListPut
+			 * osRtxThreadRegPtr
+			 * osRtxThreadWaitExit
+			 * osRtxMemoryPoolFree
+			 * osRtxMemoryPoolAlloc
+			 * MessageQueuePut
+			 * MessageQueueGet
+			 * osRtxThreadListGet
+			 * osRtxThreadWaitEnter
+
+		[Address Reference Count : 1]
+			 * rtx_msgqueue.o(.text.osMessageQueueGet)
+
+	MessageQueuePut (Thumb, 94 bytes, Stack size 20 bytes, rtx_msgqueue.o(.text.MessageQueuePut))
+
+		[Stack]
+
+			Max Depth = 20			Call Chain = MessageQueuePut
+
+
+		[Called By]
+
+			 * svcRtxMessageQueueGet
+			 * svcRtxMessageQueuePut
+			 * osRtxMessageQueuePostProcess
+
+	svcRtxMutexNew (Thumb, 112 bytes, Stack size 16 bytes, rtx_mutex.o(.text.svcRtxMutexNew))
+
+		[Stack]
+
+			Max Depth = 44			Call Chain = svcRtxMutexNew => osRtxMemoryAlloc
+
+
+		[Calls]
+
+			 * __aeabi_memclr4
+			 * osRtxMemoryAlloc
+			 * osRtxMemoryPoolAlloc
+
+		[Address Reference Count : 1]
+			 * rtx_mutex.o(.text.osMutexNew)
+
+	svcRtxMutexAcquire (Thumb, 148 bytes, Stack size 24 bytes, rtx_mutex.o(.text.svcRtxMutexAcquire))
+
+		[Stack]
+
+			Max Depth = 56			Call Chain = svcRtxMutexAcquire => osRtxThreadListSort => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadListSort
+			 * osRtxThreadListPut
+			 * osRtxThreadWaitEnter
+
+		[Address Reference Count : 1]
+			 * rtx_mutex.o(.text.osMutexAcquire)
+
+	svcRtxMutexRelease (Thumb, 180 bytes, Stack size 16 bytes, rtx_mutex.o(.text.svcRtxMutexRelease))
+
+		[Stack]
+
+			Max Depth = 72			Call Chain = svcRtxMutexRelease => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadWaitExit
+			 * osRtxThreadDispatch
+			 * osRtxThreadListGet
+
+		[Address Reference Count : 1]
+			 * rtx_mutex.o(.text.osMutexRelease)
+
+	svcRtxMutexDelete (Thumb, 180 bytes, Stack size 24 bytes, rtx_mutex.o(.text.svcRtxMutexDelete))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = svcRtxMutexDelete => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadListSort
+			 * osRtxThreadWaitExit
+			 * osRtxMemoryFree
+			 * osRtxMemoryPoolFree
+			 * osRtxThreadDispatch
+			 * osRtxThreadListGet
+
+		[Address Reference Count : 1]
+			 * rtx_mutex.o(.text.osMutexDelete)
+
+	osRtxThreadBlock (Thumb, 52 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadBlock))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osRtxThreadBlock
+
+
+		[Called By]
+
+			 * osRtxThreadDispatch
+
+	osRtxThreadDelayInsert (Thumb, 140 bytes, Stack size 16 bytes, rtx_thread.o(.text.osRtxThreadDelayInsert))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = osRtxThreadDelayInsert
+
+
+		[Called By]
+
+			 * osRtxThreadWaitEnter
+
+	osRtxThreadFree (Thumb, 80 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadFree))
+
+		[Stack]
+
+			Max Depth = 24			Call Chain = osRtxThreadFree => osRtxMemoryFree
+
+
+		[Calls]
+
+			 * osRtxThreadBeforeFree
+			 * osRtxMemoryFree
+			 * osRtxMemoryPoolFree
+
+		[Called By]
+
+			 * osRtxThreadDestroy
+
+	svcRtxThreadNew (Thumb, 496 bytes, Stack size 48 bytes, rtx_thread.o(.text.svcRtxThreadNew))
+
+		[Stack]
+
+			Max Depth = 88			Call Chain = svcRtxThreadNew => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * __aeabi_memclr4
+			 * __aeabi_memclr
+			 * osRtxMemoryFree
+			 * osRtxMemoryPoolFree
+			 * osRtxMemoryAlloc
+			 * osRtxMemoryPoolAlloc
+			 * osRtxThreadDispatch
+
+		[Called By]
+
+			 * osRtxThreadStartup
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.osThreadNew)
+
+	osThreadEntry (Thumb, 6 bytes, Stack size 0 bytes, rtx_thread.o(.text.osThreadEntry))
+
+		[Calls]
+
+			 * osThreadExit
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.svcRtxThreadNew)
+
+	osRtxThreadPostProcess (Thumb, 38 bytes, Stack size 8 bytes, rtx_thread.o(.text.osRtxThreadPostProcess))
+
+		[Stack]
+
+			Max Depth = 64			Call Chain = osRtxThreadPostProcess => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * ThreadFlagsCheck
+			 * osRtxThreadWaitExit
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.svcRtxThreadNew)
+
+	svcRtxThreadGetId (Thumb, 8 bytes, Stack size 0 bytes, rtx_thread.o(.text.svcRtxThreadGetId))
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.osThreadGetId)
+
+	svcRtxThreadSetPriority (Thumb, 66 bytes, Stack size 8 bytes, rtx_thread.o(.text.svcRtxThreadSetPriority))
+
+		[Stack]
+
+			Max Depth = 48			Call Chain = svcRtxThreadSetPriority => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadListSort
+			 * osRtxThreadDispatch
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.osThreadSetPriority)
+
+	svcRtxThreadExit (Thumb, 72 bytes, Stack size 16 bytes, rtx_thread.o(.text.svcRtxThreadExit))
+
+		[Stack]
+
+			Max Depth = 96			Call Chain = svcRtxThreadExit => osRtxMutexOwnerRelease => osRtxThreadWaitExit => osRtxThreadDispatch => osRtxThreadReadyPut => osRtxThreadListPut
+
+
+		[Calls]
+
+			 * osRtxThreadDestroy
+			 * osRtxThreadJoinWakeup
+			 * osRtxMutexOwnerRelease
+			 * osRtxThreadSwitch
+
+		[Address Reference Count : 1]
+			 * rtx_thread.o(.text.osThreadExit)
+
+	ThreadFlagsCheck (Thumb, 74 bytes, Stack size 16 bytes, rtx_thread.o(.text.ThreadFlagsCheck))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = ThreadFlagsCheck
+
+
+		[Called By]
+
+			 * osRtxThreadPostProcess
+
+	osRtxTimerTick (Thumb, 112 bytes, Stack size 24 bytes, rtx_timer.o(.text.osRtxTimerTick))
+
+		[Stack]
+
+			Max Depth = 80			Call Chain = osRtxTimerTick => osMessageQueuePut => osRtxPostProcess => osRtxKernelErrorNotify
+
+
+		[Calls]
+
+			 * osRtxKernelErrorNotify
+			 * osMessageQueuePut
+			 * TimerInsert
+
+		[Address Reference Count : 1]
+			 * rtx_timer.o(.text.osRtxTimerSetup)
+
+	TimerInsert (Thumb, 72 bytes, Stack size 16 bytes, rtx_timer.o(.text.TimerInsert))
+
+		[Stack]
+
+			Max Depth = 16			Call Chain = TimerInsert
+
+
+		[Called By]
+
+			 * osRtxTimerTick
+
+	_dadd1 (Thumb, 290 bytes, Stack size 20 bytes, daddsub.o(.text), UNUSED)
+
+		[Called By]
+
+			 * _drsb
+			 * _dsub
+			 * _dadd
+
+	_dsub1 (Thumb, 470 bytes, Stack size 40 bytes, daddsub.o(.text), UNUSED)
+
+		[Called By]
+
+			 * _drsb
+			 * _dsub
+			 * _dadd
+
+	_fadd1 (Thumb, 0 bytes, Stack size unknown bytes, faddsub.o(x$fpl$fadd), UNUSED)
+
+		[Called By]
+
+			 * _fsub
+
+	_fsub1 (Thumb, 0 bytes, Stack size unknown bytes, faddsub.o(x$fpl$fsub), UNUSED)
+
+		[Called By]
+
+			 * _fadd
+
+	_printf_input_char (Thumb, 10 bytes, Stack size 0 bytes, _printf_char_common.o(.text))
+
+		[Address Reference Count : 1]
+			 * _printf_char_common.o(.text)
+
+
+Undefined Global Symbols
+
+	_call_atexit_fns (ARM, 0 bytes, Stack size 0 bytes, UNDEFINED)
+
+		[Called By]
+
+			 * exit
+
+	_printf_mbtowc (ARM, 0 bytes, Stack size 0 bytes, UNDEFINED)
+
+		[Called By]
+
+			 * _printf_cs_common
+
+	_printf_truncate_signed (ARM, 0 bytes, Stack size 0 bytes, UNDEFINED)
+
+		[Called By]
+
+			 * _printf_int_dec
+
+	_printf_truncate_unsigned (ARM, 0 bytes, Stack size 0 bytes, UNDEFINED)
+
+		[Called By]
+
+			 * _printf_int_dec
